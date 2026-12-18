@@ -1,0 +1,129 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+
+import SecondNumericalIndexCKL2AndItsDual
+
+/-!
+# Axiom Verification (`SecondNumericalIndexCKL2AndItsDual.Verify`)
+
+Audits `#print axioms` on all 98 explicitly queried public theorems of
+`SecondNumericalIndexCKL2AndItsDual`, including all 12 compared theorems exposed in
+`Challenge.lean` / `Solution.lean` / `comparator.json` (compiler-generated auxiliary
+theorems such as `*.eq_1` recorded in `receipt.json` are not separately queried).
+-/
+
+-- Basic properties, isometry invariance, and adjoint duality (37)
+#print axioms SecondNumericalIndexCKL2AndItsDual.normingPair_apply_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_nonneg
+#print axioms SecondNumericalIndexCKL2AndItsDual.le_numericalRadius
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_le_of
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_le_norm
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_zero
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_add_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_smul_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_smul
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_neg
+#print axioms SecondNumericalIndexCKL2AndItsDual.quotientNorm_nonneg
+#print axioms SecondNumericalIndexCKL2AndItsDual.quotientNorm_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.quotientNorm_le_norm
+#print axioms SecondNumericalIndexCKL2AndItsDual.le_quotientNorm
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_le_quotientNorm
+#print axioms SecondNumericalIndexCKL2AndItsDual.quotientNorm_smul
+#print axioms SecondNumericalIndexCKL2AndItsDual.exists_normingPair
+#print axioms SecondNumericalIndexCKL2AndItsDual.quotientNorm_id
+#print axioms SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_nonneg
+#print axioms SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_le_div
+#print axioms SecondNumericalIndexCKL2AndItsDual.le_secondNumericalIndex
+#print axioms SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_mul_quotientNorm_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_le_of_norm_id_add_smul_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.conjOperator_apply
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_conjOperator
+#print axioms SecondNumericalIndexCKL2AndItsDual.quotientNorm_conjOperator
+#print axioms SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_congr
+#print axioms SecondNumericalIndexCKL2AndItsDual.dualOp_apply
+#print axioms SecondNumericalIndexCKL2AndItsDual.dualOp_id
+#print axioms SecondNumericalIndexCKL2AndItsDual.dualOp_add
+#print axioms SecondNumericalIndexCKL2AndItsDual.dualOp_sub
+#print axioms SecondNumericalIndexCKL2AndItsDual.dualOp_smul
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_dualOp
+#print axioms SecondNumericalIndexCKL2AndItsDual.le_numericalRadius_dualOp
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_dualOp
+#print axioms SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ge_dual_of_skew_surj
+
+-- Noncomplementation (2)
+#print axioms SecondNumericalIndexCKL2AndItsDual.no_bounded_projection_ellInf_real_to_c0
+#print axioms SecondNumericalIndexCKL2AndItsDual.no_bounded_projection_ellInf_to_c0_and_c
+
+-- Headline Theorem 1(1): C(K, l2^d) lower bound and skew projection (21)
+#print axioms SecondNumericalIndexCKL2AndItsDual.isSkewAdjoint_iff_adjoint_eq_neg
+#print axioms SecondNumericalIndexCKL2AndItsDual.inner_self_eq_zero_of_isSkewAdjoint
+#print axioms SecondNumericalIndexCKL2AndItsDual.isSkewAdjoint_skewPart
+#print axioms SecondNumericalIndexCKL2AndItsDual.skewPart_eq_self_of_isSkewAdjoint
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_skewPart_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.symPart_inner_comm
+#print axioms SecondNumericalIndexCKL2AndItsDual.inner_symPart_self
+#print axioms SecondNumericalIndexCKL2AndItsDual.adjoint_sub_skewPart_eq
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_sym_add_skew_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.mulOp_apply
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_mulOp_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_mulOp_eq_zero
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_constFieldOp_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.continuous_constFieldOp
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_skewField_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_skewProjection_apply_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_skewProjection_eq_zero
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_evalInnerDual_eq
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_sub_skewProjection_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.continuousMap_skew_projection
+#print axioms SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_ge_half
+
+-- Headline Theorem 1(2): sharp equality 1/2 at non-isolated G_delta point (18)
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_stdE0
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_stdE1
+#print axioms SecondNumericalIndexCKL2AndItsDual.inner_stdE0_stdE0
+#print axioms SecondNumericalIndexCKL2AndItsDual.inner_stdE1_stdE1
+#print axioms SecondNumericalIndexCKL2AndItsDual.inner_stdE0_stdE1
+#print axioms SecondNumericalIndexCKL2AndItsDual.inner_stdE1_stdE0
+#print axioms SecondNumericalIndexCKL2AndItsDual.quarterTurn_apply
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_quarterTurn_apply_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.isSkewAdjoint_quarterTurn
+#print axioms SecondNumericalIndexCKL2AndItsDual.quarterTurn_stdE0
+#print axioms SecondNumericalIndexCKL2AndItsDual.quarterTurn_stdE1
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_extremalOp_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_extremalOp_le_one
+#print axioms SecondNumericalIndexCKL2AndItsDual.quotientNorm_extremalOp_eq_two
+#print axioms SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_eq_half
+#print axioms SecondNumericalIndexCKL2AndItsDual.exists_nonisolated_of_compact_infinite
+#print axioms SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_metrizable_eq_half
+#print axioms SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_countable_eq_half
+
+-- Headline Theorem 2(1): l1(Gamma, l2^d) lower bound and skew characterization (12)
+#print axioms SecondNumericalIndexCKL2AndItsDual.ell1_norm_eq_tsum
+#print axioms SecondNumericalIndexCKL2AndItsDual.ell1_summable_norm
+#print axioms SecondNumericalIndexCKL2AndItsDual.ell1_hasSum_norm
+#print axioms SecondNumericalIndexCKL2AndItsDual.ell1DiagOp_apply
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_ell1DiagOp_eq_zero
+#print axioms SecondNumericalIndexCKL2AndItsDual.ell1_opNorm_le_of_single
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_blockEntry_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.ell1SkewDiag_apply
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_ell1SkewDiag_eq_zero
+#print axioms SecondNumericalIndexCKL2AndItsDual.norm_sub_ell1SkewDiag_le
+#print axioms SecondNumericalIndexCKL2AndItsDual.ell1_skew_characterization
+#print axioms SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ell1_ge_inv_sqrt_two
+
+-- Headline Theorem 2(2)-(3): isometric dual, Problem 9.4 negative, adjoint drop (6)
+#print axioms SecondNumericalIndexCKL2AndItsDual.ell1DualFun_apply
+#print axioms SecondNumericalIndexCKL2AndItsDual.onePointSpike_apply_coe
+#print axioms SecondNumericalIndexCKL2AndItsDual.onePointSpike_apply_infty
+#print axioms SecondNumericalIndexCKL2AndItsDual.half_lt_inv_sqrt_two
+#print axioms SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_negative
+#print axioms SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_countable_compact
+
+-- Headline Theorem 2(4): c0(H) isomorphic contrast (2)
+#print axioms SecondNumericalIndexCKL2AndItsDual.numericalRadius_c0DiagOp_eq_zero
+#print axioms SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_c0_contrast

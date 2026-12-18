@@ -1,0 +1,46 @@
+# `SecondNumericalIndexCKL2AndItsDual` (Lean 4 Formalization)
+
+Pure-kernel Lean 4 (`v4.35.0`) + Mathlib formalization of the second numerical index $n'(C(K, \ell_2^d))$ ($d \ge 2$) and its dual, resolving Kim–Lee–Martín–Merí (arXiv:1604.06198) Problem 9.4 negatively, partially resolving Problem 9.6, exhibiting a strict quotient-norm drop under adjunction ($\|T^* + Z(X^*)\| = 1 < 2 = \|T + Z(X)\|$), establishing the isomorphic contrast $c(\ell_2^d) \simeq_L c_0(\ell_2^d)$, and formalizing Phillips–Whitley noncomplementation in $\ell_\infty$.
+
+Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+
+## Compared Results (12 of 12 in `Challenge.lean` and `Solution.lean`: 8 Main Theorems, 2 Direct Corollaries, 2 Supporting Results)
+
+1. `secondNumericalIndex_continuousMap_ge_half`: $n'(C(K, \ell_2^d)) \ge 1/2$ for nonempty compact Hausdorff $K$ and $d \ge 2$.
+2. `continuousMap_skew_projection`: contractive linear projection onto $Z(C(K, \ell_2^d))$ with $\|T - PT\| \le 2\,v(T)$ and continuous skew-multiplier characterization.
+3. `secondNumericalIndex_continuousMap_eq_half`: $n'(C(K, \ell_2^d)) = n'(C(K, \mathbb{C})) = 1/2$ whenever $K$ has a non-isolated $G_\delta$ point.
+4. `secondNumericalIndex_continuousMap_metrizable_eq_half`: equality $1/2$ for every infinite compact metric space $K$.
+5. `secondNumericalIndex_continuousMap_countable_eq_half`: equality $1/2$ for every countably infinite compact Hausdorff space $K$.
+6. `secondNumericalIndex_ell1_ge_inv_sqrt_two`: $n'(\ell_1(\Gamma, \ell_2^d)) \ge 1/\sqrt{2}$ for every nonempty $\Gamma$ and $d \ge 2$.
+7. `ell1_skew_characterization`: $\sqrt{2}$ residual bound and bounded skew-diagonal characterization of $Z(\ell_1(\Gamma, \ell_2^d))$.
+8. `numericalRadius_dualOp`: elementary adjoint invariance $v(T^*) = v(T)$ on every real normed space.
+9. `klmm_problem_9_4_negative`: on $X = C(\omega + 1, \ell_2^2)$, $n'(X) = 1/2$, $n'(X^*) \ge 1/\sqrt{2}$, $n'(X) < n'(X^*)$, and existence of $T$ with $\|T^* + Z(X^*)\| = 1 < 2 = \|T + Z(X)\|$.
+10. `klmm_problem_9_4_countable_compact`: isometric dual $C(K, \ell_2^d)^* \simeq_{\mathrm{li}} \ell_1(K, \ell_2^d)$ and strict separation $n'(X^*) \ge 1/\sqrt{2} > 1/2 = n'(X)$ for every countably infinite compact Hausdorff $K$.
+11. `secondNumericalIndex_c0_contrast`: $c(\ell_2^d) \simeq_L c_0(\ell_2^d)$ with isometric duals $c_0(\ell_2^d)^* \simeq_{\mathrm{li}} \ell_1(\mathbb{N}, \ell_2^d) \simeq_{\mathrm{li}} c(\ell_2^d)^*$, yet $n'(c_0(\ell_2^d)) \ge n'(c_0(\ell_2^d)^*) \ge 1/\sqrt{2} > 1/2 = n'(c(\ell_2^d))$.
+12. `no_bounded_projection_ellInf_to_c0_and_c`: Phillips–Whitley noncomplementation of $c_0(\mathbb{R})$, $c(\ell_2^d)$, and $c_0(\ell_2^d)$ in their $\ell_\infty$ biduals.
+
+## Verification
+
+- `Solution.lean` and all modules under `SecondNumericalIndexCKL2AndItsDual/` compile with `0 sorry`, `0 native_decide`, and standard Lean axioms (`propext`, `Quot.sound`, `Classical.choice`) only.
+- `Challenge.lean` intentionally holds 12 Palomar Comparator `sorry` placeholders.
+- `SecondNumericalIndexCKL2AndItsDual/Sanity.lean` provides 11 kernel-checked hypothesis-satisfiability witnesses plus 18 affirmative/negative calibration tests covering all 9 definitions in `Challenge.lean`.
+- `SecondNumericalIndexCKL2AndItsDual/Verify.lean` runs `#print axioms` on the 98 explicitly queried public theorems of the proved library (excluding the 29 `Sanity.lean` declarations).
+- Reproduce the Lean 4 kernel build and verification checks via:
+  ```bash
+  lake build
+  lake env lean SecondNumericalIndexCKL2AndItsDual/Verify.lean
+  lake env lean SecondNumericalIndexCKL2AndItsDual/Sanity.lean
+  ```
+- Explicit scope boundaries and excluded conditional remarks are documented in [SecondNumericalIndexCKL2AndItsDual/BARRIERS.md](SecondNumericalIndexCKL2AndItsDual/BARRIERS.md).
+
+## Prior Work and Antecedents
+
+- **S. K. Kim, H. J. Lee, M. Martín, and J. Merí**, *"On a second numerical index for Banach spaces"* (`https://arxiv.org/abs/1604.06198`) — arXiv:1604.06198v1 (2016) and 22 July 2017 author revision read in full (published in *Proc. Roy. Soc. Edinburgh Sect. A* 150 (2020), no. 2, 1003–1051, `doi:10.1017/prm.2018.75`, Crossref-verified, journal PDF not read). Introduces the second numerical index $n'(X)$, poses Problem 9.4 (v1 Problem 10.4) on whether $n'(X^*) \le n'(X)$, poses Problem 9.6 (v1 Problem 10.6) on $n'(X_{\mathbb{R}})$ for complex $X$, and raises the question between Proposition 5.1 and Lemma 5.2 (v1 p. 15, between Prop. 6.1 and Lemma 6.2) on whether $\|T^* + Z(X^*)\| = \|T + Z(X)\|$.
+- **R. Payá**, *"Numerical range of operators and structure in Banach spaces"* (`https://zbmath.org/?q=an:0464.47001`) — *Quart. J. Math. Oxford Ser. (2)* 33 (1982), no. 3, 357–364 (`doi:10.1093/qmath/33.3.357`; zbMATH metadata verified and cited via KLMM 2017 Lemma 1.10 / v1 Lemma 2.10, primary PDF not read). Lemma 5 establishes diagonality of zero-numerical-radius operators on non-Euclidean absolute sums (the qualitative antecedent for the skew-diagonal characterization of $Z(\ell_1(\Gamma, \ell_2^d))$ in `ell1_skew_characterization`); Claims 6–7 give an independent elementary two-plane proof and unconditional Lean 4 formalization of the quantitative residual bound $\|U - W\| \le \sqrt{2}\,v(U)$ and universal lower bound $n'(\ell_1(\Gamma, \ell_2^d)) \ge 1/\sqrt{2}$ (stronger constants $49/(9\sqrt{21})$ and $9\sqrt{21}/49$ follow from written Lemma 20 of the unrefereed companion preprint `doi:10.5281/zenodo.24748512` v3 outside Lean); both the qualitative characterization and the unconditional quantitative bounds are proved self-containedly in `SecondNumericalIndexCKL2AndItsDual/Ell1Lower.lean`.
+- **H. Rosenthal**, *"Functional hilbertian sums"* (`https://msp.org/pjm/1986/124-2/pjm-v124-n2-p11-s.pdf`) — *Pacific J. Math.* 124 (1986), no. 2, 417–467 (Section 1, pp. 417–428 read directly; Prop. 1.2(d), p. 422). Context for compressions of skew-Hermitian operators by norm-one projections.
+- **R. S. Phillips**, *"On linear transformations"* (`https://zbmath.org/?q=an:0025.34202`) — *Trans. Amer. Math. Soc.* 48 (1940), 516–541 (`doi:10.1090/S0002-9947-1940-0004094-3`; zbMATH metadata verified, primary PDF not read). Classical noncomplementation of $c_0$ in $\ell_\infty$, proved self-containedly in `SecondNumericalIndexCKL2AndItsDual/Noncomplementation.lean`.
+- **R. Whitley**, *"Projecting $m$ onto $c_0$"* (`https://zbmath.org/?q=an:0139.06401`) — *Amer. Math. Monthly* 73 (1966), 285–286 (zbMATH metadata verified, primary PDF not read). Almost-disjoint-sets proof method adapted self-containedly in `SecondNumericalIndexCKL2AndItsDual/Noncomplementation.lean`.
+- **J. Duncan, C. M. McGregor, J. D. Pryce, and A. J. White**, *"The numerical index of a normed space"* (`https://zbmath.org/?q=an:0202.41701`) — *J. London Math. Soc.* (2) 2 (1970), 481–488 (cited via KLMM 2017 Prop. 1.5; primary PDF not read). Adjoint numerical-radius invariance $v(T^*) = v(T)$, proved self-containedly in `SecondNumericalIndexCKL2AndItsDual/Basic.lean`.
+- **Tyler B. Hughes**, *"The second numerical index of sums of a Hilbert space and a Banach space"* (`https://doi.org/10.5281/zenodo.24748512`, version v3) — unrefereed companion preprint whose written Hilbert-row inequality (Lemma 20, outside Lean), paired with the column-state bound here, yields stronger $\ell_1$-sum constants $49/(9\sqrt{21})$ and $9\sqrt{21}/49$; referenced in `SecondNumericalIndexCKL2AndItsDual/BARRIERS.md` to explain why those conditional values remain excluded from all unconditional headline claims in `Challenge.lean`.
+
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.

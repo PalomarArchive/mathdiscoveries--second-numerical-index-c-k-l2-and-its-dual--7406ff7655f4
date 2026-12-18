@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_ge_half",
+    "SecondNumericalIndexCKL2AndItsDual.continuousMap_skew_projection",
+    "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_eq_half",
+    "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_metrizable_eq_half",
+    "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_countable_eq_half",
+    "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ell1_ge_inv_sqrt_two",
+    "SecondNumericalIndexCKL2AndItsDual.ell1_skew_characterization",
+    "SecondNumericalIndexCKL2AndItsDual.numericalRadius_dualOp",
+    "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_negative",
+    "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_countable_compact",
+    "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_c0_contrast",
+    "SecondNumericalIndexCKL2AndItsDual.no_bounded_projection_ellInf_to_c0_and_c"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

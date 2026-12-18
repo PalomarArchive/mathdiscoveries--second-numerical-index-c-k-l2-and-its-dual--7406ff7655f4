@@ -1,0 +1,311 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The Second Numerical Index of C(K, l2^d) and Its Dual"
+  description: >-
+    For finite-dimensional real Hilbert spaces H = l2^d (d >= 2), we prove in
+    pure-kernel Lean 4 + Mathlib (12 of 12 compared results: 8 main theorems,
+    2 direct corollaries, 2 supporting results; zero sorry in the proved
+    library, zero native_decide, standard axioms only):
+    n'(C(K, H)) >= 1/2 for every nonempty compact Hausdorff K with a
+    contractive linear projection onto Z(C(K, H)) and continuous skew-adjoint
+    multiplier characterization; sharp equality n'(C(K, l2^d)) = n'(C(K, C)) =
+    1/2 whenever K has a non-isolated G_delta point (including infinite compact
+    metric and countably infinite compact Hausdorff spaces, partially answering
+    KLMM Problem 9.6); n'(l1(Gamma, H)) >= 1/sqrt(2) for nonempty Gamma;
+    isometric dual C(K, H)* ~= l1(K, H) and strict dual separation n'(X*) >
+    n'(X) for every countably infinite compact Hausdorff K (settling KLMM
+    Problem 9.4 negatively); an explicit adjoint quotient-norm drop ||T* +
+    Z(X*)|| = 1 < 2
+    = ||T + Z(X)|| on c(l2^2); elementary v(T*) = v(T); the isomorphic contrast
+    c(H) ~= c0(H) with n'(c0(H)) >= 1/sqrt(2) > 1/2; and Phillips-Whitley
+    noncomplementation in l_infty. No human mathematician has yet refereed the
+    proof. https://mathdiscoveries.org/results/second-numerical-index-c-k-l2-and-its-dual
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.FA"]
+  msc2020: ["46B04", "46B20", "47A12", "46E40"]
+
+sources:
+  - title: "The Second Numerical Index of C(K, l2^d) and Its Dual"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/second-numerical-index-c-k-l2-and-its-dual"
+    type: paper
+    location: "https://mathdiscoveries.org/results/second-numerical-index-c-k-l2-and-its-dual"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      Companion research finding formalized unconditionally in pure-kernel
+      Lean 4 + Mathlib (12 of 12 compared results: 8 main theorems, 2 direct
+      corollaries, 2 supporting results). Scope boundaries,
+      excluded conditional remarks, and prior-work search limitations are
+      documented in SecondNumericalIndexCKL2AndItsDual/BARRIERS.md. Generated
+      and checked by AI systems. No human mathematician has yet refereed the
+      proof.
+  - title: "On a second numerical index for Banach spaces"
+    authors:
+      - "Sun Kwang Kim"
+      - "Han Ju Lee"
+      - "Miguel Martin"
+      - "Javier Meri"
+    id: "arXiv:1604.06198"
+    type: paper
+    location: "https://arxiv.org/abs/1604.06198"
+    relationship: background
+    note: >-
+      Read depth: arXiv:1604.06198v1 (2016) and the 22 July 2017 author revision
+      read in full; published journal edition (Proc. Roy. Soc. Edinburgh Sect. A
+      150 (2020), no. 2, 1003-1051, doi:10.1017/prm.2018.75, metadata verified
+      via Crossref) not separately inspected. Introduces the
+      second numerical index n'(X), poses Problem 9.4 (v1 Problem 10.4) on
+      whether n'(X*) <= n'(X), poses Problem 9.6 (v1 Problem 10.6) on n'(X_R)
+      for complex X, and raises the question between Proposition 5.1 and Lemma
+      5.2 (v1 p. 15 between Proposition 6.1 and Lemma 6.2) on whether
+      ||T* + Z(X*)|| = ||T + Z(X)||.
+  - title: "Functional hilbertian sums"
+    authors:
+      - "Haskell Rosenthal"
+    id: "https://msp.org/pjm/1986/124-2/pjm-v124-n2-p11-s.pdf"
+    type: paper
+    location: "https://msp.org/pjm/1986/124-2/pjm-v124-n2-p11-s.pdf"
+    relationship: background
+    note: >-
+      Pacific J. Math. 124 (1986), no. 2, 417-467. Read depth: open-access PDF
+      Section 1 (pp. 417-428) read directly; Proposition 1.2(d), p. 422
+      establishes that the compression of a skew-Hermitian operator by a
+      norm-one projection is skew-Hermitian (context for the noncomplementation
+      remark).
+  - title: "On linear transformations"
+    authors:
+      - "Ralph S. Phillips"
+    id: "zbl:0025.34202"
+    type: paper
+    location: "https://zbmath.org/?q=an:0025.34202"
+    relationship: adapts
+    note: >-
+      Trans. Amer. Math. Soc. 48 (1940), 516-541
+      (doi:10.1090/S0002-9947-1940-0004094-3). Read depth: zbMATH metadata
+      verified; primary AMS PDF not read. Classical historical context for
+      noncomplementation of c0 in l_infty, proved self-containedly in Lean 4 in
+      Noncomplementation.lean.
+  - title: "Projecting m onto c_0"
+    authors:
+      - "Robert Whitley"
+    id: "https://zbmath.org/?q=an:0139.06401"
+    type: paper
+    location: "Amer. Math. Monthly 73 (1966), 285-286"
+    relationship: adapts
+    note: >-
+      Read depth: bibliographic metadata verified via zbMATH; primary full text
+      not read. Classical almost-disjoint-sets historical context; the proof in
+      Noncomplementation.lean is self-contained via binary-prefix encoding.
+  - title: "The numerical index of a normed space"
+    authors:
+      - "John Duncan"
+      - "Colin M. McGregor"
+      - "John D. Pryce"
+      - "Anthony J. White"
+    id: "https://zbmath.org/?q=an:0202.41701"
+    type: paper
+    location: "J. London Math. Soc. (2) 2 (1970), 481-488"
+    relationship: background
+    note: >-
+      Read depth: cited via KLMM 2017 Prop. 1.5; primary full text not read.
+      Adjoint numerical-radius invariance v(T*) = v(T) is proved
+      self-containedly in Lean 4 in Basic.lean (numericalRadius_dualOp).
+  - title: "Numerical range of operators and structure in Banach spaces"
+    authors:
+      - "Rafael Paya"
+    id: "https://zbmath.org/?q=an:0464.47001"
+    type: paper
+    location: "Quart. J. Math. Oxford Ser. (2) 33 (1982), no. 3, 357-364"
+    relationship: background
+    note: >-
+      doi:10.1093/qmath/33.3.357 (Zbl 0464.47001). Read depth: bibliographic
+      metadata verified via zbMATH and cited via KLMM 2017 Lemma 1.10 (v1
+      Lemma 2.10, ref. [27]); primary Oxford PDF not read. Lemma 5 provides the
+      qualitative antecedent that zero-numerical-radius operators on
+      non-Euclidean absolute sums are diagonal (applied coordinatewise to
+      Z(l1(Gamma, H)) in Claim 7 / Theorem 7), whereas Claims 6 and 7 provide
+      an independent elementary two-plane proof and unconditional pure-kernel
+      Lean 4 formalization of the quantitative residual estimate
+      ||U - W|| <= sqrt(2) v(U) and universal lower bound
+      n'(l1(Gamma, H)) >= 1/sqrt(2) (written Lemma 20 of the unrefereed
+      companion Zenodo preprint v3, doi:10.5281/zenodo.24748512, outside Lean,
+      yields stronger constants 49/(9*sqrt(21)) and 9*sqrt(21)/49 when paired
+      with the column-state inequality); both the qualitative skew-diagonal
+      characterization and the unconditional quantitative bounds are proved
+      self-containedly in Lean 4 in Ell1Lower.lean.
+  - title: "The second numerical index of sums of a Hilbert space and a Banach space"
+    authors:
+      - "Tyler B. Hughes"
+    id: "doi:10.5281/zenodo.24748512"
+    type: other
+    location: "https://doi.org/10.5281/zenodo.24748512"
+    relationship: background
+    note: >-
+      Unrefereed companion Zenodo preprint (version v3); referenced in
+      SecondNumericalIndexCKL2AndItsDual/BARRIERS.md and the conditional remark
+      of Section 7 because its written Hilbert-row inequality (Lemma 20, outside
+      Lean), paired with the column-state inequality here, yields stronger
+      constants 49/(9*sqrt(21)) < sqrt(2) and 9*sqrt(21)/49 > 1/sqrt(2)
+      (alongside conditional exact values sqrt(243/343) = 9*sqrt(21)/49 that
+      remain excluded from all unconditional headline claims in Challenge.lean).
+
+related_formalizations:
+  - id: "https://doi.org/10.5281/zenodo.24748512"
+    relationship: independent
+    note: >-
+      Independent companion preprint and Lean 4 formalization ("The second
+      numerical index of sums of a Hilbert space and a Banach space", Zenodo
+      v3, unrefereed by a human mathematician) proving n'(H oplus_infty H) =
+      n'(H oplus_1 H) = sqrt(243/343) = 9*sqrt(21)/49 for 2-summand sums
+      (Theorems 5-6 and Corollaries 7-8) alongside a written Lemma 20 for
+      c_0- and l_1-sums. The present package is completely independent of that
+      preprint and proves its 12 results on C(K, l2^d), l1(Gamma, l2^d),
+      KLMM Problems 9.4 and 9.6, c_0(H) vs c(H), and Phillips-Whitley
+      noncomplementation unconditionally in pure-kernel Lean 4 without importing
+      or assuming any result from doi:10.5281/zenodo.24748512.
+
+status:
+  scope: >-
+    Proved unconditionally in Lean 4 + Mathlib (v4.35.0) with standard axioms
+    only (zero sorry in Solution.lean and the proved library while
+    Challenge.lean holds 12 intentional Palomar Comparator sorry placeholders,
+    zero native_decide). All 12 of 12 compared results (8 main theorems, 2
+    direct corollaries, 2 supporting results) in Challenge.lean are
+    proved in Solution.lean and backed by
+    SecondNumericalIndexCKL2AndItsDual/*.lean and
+    SecondNumericalIndexCKL2AndItsDual/Verify.lean (98 explicitly queried
+    public library theorems, excluding the 29 Sanity.lean declarations), plus 29
+    Sanity.lean checks (11 hypothesis-satisfiability witnesses and 18
+    affirmative/negative calibration tests covering all 9 definitions in
+    Challenge.lean). Explicit scope boundaries and excluded conditional remarks
+    are documented in SecondNumericalIndexCKL2AndItsDual/BARRIERS.md.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM"
+      prompting_notes: >-
+        Statement-first pure-kernel Lean 4.35.0 + Mathlib formalization; raw
+        prompt transcripts and session logs are not archived in this
+        repository.
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: >-
+    None on the 12 compared results (8 main theorems, 2 direct corollaries, 2
+    supporting results) in Challenge.lean. Conditional exact
+    values sqrt(243/343) = 9*sqrt(21)/49, compact spaces without a non-isolated
+    G_delta point, infinite-dimensional Hilbert fibres, and general complex
+    spaces outside C(K, C) remain outside Challenge.lean (see
+    SecondNumericalIndexCKL2AndItsDual/BARRIERS.md).
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: >-
+    An automated statement-fidelity assessment examined all 12 compared formal
+    theorem statements, all 9 trusted definitions, and all 29 Sanity.lean
+    declarations (11 hypothesis-satisfiability witnesses and 18 definition
+    calibration tests), mapping and comparing the formal statements against the
+    companion informal mathematical statements as documented in the pinned
+    records (SecondNumericalIndexCKL2AndItsDual/fidelity.json). Mechanically,
+    the Lean 4.35.0 kernel (lake build and
+    SecondNumericalIndexCKL2AndItsDual/Verify.lean covering the 98 explicitly
+    queried public library theorems, excluding the 29 Sanity.lean declarations)
+    verifies zero sorry in Solution.lean and the proved library (while
+    Challenge.lean intentionally holds 12 Palomar Comparator sorry
+    placeholders), zero native_decide, and standard axioms only. Mechanical
+    Palomar Comparator verification and automated editorial review run in the
+    Palomar submission pipeline after submission. No human mathematician has
+    yet refereed the proof.
+
+alignment:
+  namespace: "SecondNumericalIndexCKL2AndItsDual"
+  statements:
+    - source: "Claim 1: universal lower bound n'(C(K, l2^d)) >= 1/2"
+      lean: "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_ge_half"
+      module: "Challenge"
+      status: proved
+      note: "For nonempty compact Hausdorff K and d >= 2, (1 / 2 : ℝ) <= secondNumericalIndex C(K, EuclideanSpace ℝ (Fin d))."
+    - source: "Claim 2: contractive skew projection onto Z(C(K, l2^d)) and skew multiplier characterization"
+      lean: "SecondNumericalIndexCKL2AndItsDual.continuousMap_skew_projection"
+      module: "Challenge"
+      status: proved
+      note: "Contractive linear projection P with ||P T|| <= ||T|| for all T (equivalently ||P|| <= 1), v(P T) = 0, ||T - P T|| <= 2 v(T), and characterization of Z(C(K, l2^d)) as continuous skew-adjoint multipliers."
+    - source: "Claim 3: sharp equality n'(C(K, l2^d)) = n'(C(K, C)) = 1/2 at a non-isolated G_delta point"
+      lean: "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_eq_half"
+      module: "Challenge"
+      status: proved
+      note: "Partial exact answer to KLMM Problem 9.6 for compact Hausdorff K containing a non-isolated G_delta point and d >= 2."
+    - source: "Claim 4: equality 1/2 for infinite compact metric spaces"
+      lean: "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_metrizable_eq_half"
+      module: "Challenge"
+      status: proved
+      note: "Corollary of Claim 3 for every infinite compact MetricSpace K and d >= 2."
+    - source: "Claim 5: equality 1/2 for countably infinite compact Hausdorff spaces"
+      lean: "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_countable_eq_half"
+      module: "Challenge"
+      status: proved
+      note: "Corollary of Claim 3 for every countably infinite compact Hausdorff K and d >= 2."
+    - source: "Claim 6: universal lower bound n'(l1(Gamma, l2^d)) >= 1/sqrt(2)"
+      lean: "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ell1_ge_inv_sqrt_two"
+      module: "Challenge"
+      status: proved
+      note: "For every nonempty index set Gamma and d >= 2, 1 / Real.sqrt 2 <= secondNumericalIndex (lp (fun _ : Gamma => EuclideanSpace ℝ (Fin d)) 1)."
+    - source: "Claim 7: sqrt(2) residual bound and skew-diagonal characterization of Z(l1(Gamma, l2^d))"
+      lean: "SecondNumericalIndexCKL2AndItsDual.ell1_skew_characterization"
+      module: "Challenge"
+      status: proved
+      note: "Residual bound ||U - W|| <= sqrt(2) v(U) and bounded skew-diagonal characterization of Z(l1(Gamma, l2^d))."
+    - source: "Claim 8: adjoint numerical-radius invariance v(T*) = v(T)"
+      lean: "SecondNumericalIndexCKL2AndItsDual.numericalRadius_dualOp"
+      module: "Challenge"
+      status: proved
+      note: "Elementary proof of numericalRadius (dualOp T) = numericalRadius T on every real normed space."
+    - source: "Claim 9: negative answer to KLMM Problem 9.4 and strict adjoint quotient-norm drop on c(l2^2)"
+      lean: "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_negative"
+      module: "Challenge"
+      status: proved
+      note: "On X = C(OnePoint N, l2^2), n'(X) = 1/2 < 1/sqrt(2) <= n'(X*) and explicit T with ||T* + Z(X*)|| = 1 < 2 = ||T + Z(X)||."
+    - source: "Claim 10: isometric dual C(K, l2^d)* ~= l1(K, l2^d) and n'(X*) > n'(X) for countably infinite compact Hausdorff K"
+      lean: "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_countable_compact"
+      module: "Challenge"
+      status: proved
+      note: "Linear isometric dual equivalence via Riesz-Markov-Kakutani and countable decomposition, yielding n'(X) = 1/2 < 1/sqrt(2) <= n'(X*)."
+    - source: "Claim 11: isomorphic contrast c(l2^d) ~= c0(l2^d) with isometric duals and opposite dual inequality"
+      lean: "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_c0_contrast"
+      module: "Challenge"
+      status: proved
+      note: "Explicit isomorphism c(H) ~= c0(H), isometric duals c0(H)* ~= l1(N, H) ~= c(H)*, and n'(c0(H)) >= n'(c0(H)*) >= 1/sqrt(2) > 1/2 = n'(c(H))."
+    - source: "Claim 12: Phillips-Whitley noncomplementation of c0, c(l2^d), and c0(l2^d) in their l_infty biduals"
+      lean: "SecondNumericalIndexCKL2AndItsDual.no_bounded_projection_ellInf_to_c0_and_c"
+      module: "Challenge"
+      status: proved
+      note: "Self-contained almost-disjoint-sets proof that none of c0(R), c(l2^d), or c0(l2^d) admits a bounded linear projection from l_infty."
+
+acknowledgements: >-
+  Built on Lean 4 and Mathlib (v4.35.0). Background literature (read depths
+  documented in sources above): Kim, Lee, Martin, and Meri (arXiv:1604.06198),
+  Rosenthal (1986), Paya (1982), Phillips (1940), Whitley (1966), and Duncan,
+  McGregor, Pryce, and White (1970).

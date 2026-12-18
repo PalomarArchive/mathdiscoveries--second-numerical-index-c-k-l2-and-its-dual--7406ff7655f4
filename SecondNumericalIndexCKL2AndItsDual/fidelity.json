@@ -1,0 +1,284 @@
+{
+  "schema_version": 2,
+  "target": "SecondNumericalIndexCKL2AndItsDual",
+  "spec_module": "Challenge",
+  "sources_sha256": "a088c88a906c14f37b735c8f0530cd2d848a657f1c9ed9780afcd1f74df70560",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 98,
+    "specification_definitions": 9,
+    "compared_theorems": 12,
+    "supporting": 86,
+    "note": "axiom_reports counts the 98 standalone #print axioms theorem queries in SecondNumericalIndexCKL2AndItsDual/Verify.lean (12 compared theorems + 86 supporting public theorems); the 9 specification definitions, helper definitions, and compiler-generated auxiliary declarations such as *.eq_1 lack standalone #print axioms queries, and the 29 Sanity.lean declarations (11 hypothesis-satisfiability witnesses + 18 calibration tests) are checked separately by the kernel sanity audit."
+  },
+  "external_hypotheses": [],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "id": "C1",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every nonempty compact Hausdorff space K and every integer d ≥ 2, the second numerical index satisfies n'(C(K, ℓ₂ᵈ)) ≥ 1/2.",
+      "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_ge_half",
+      "lean_statement_sha256": "19386dee05149dcb972c596fd006a888f41b43822656f812d2612dfebbadae21",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_ge_half_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C2",
+      "id": "C2",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every nonempty compact Hausdorff space K and every integer d ≥ 2, letting H = ℓ₂ᵈ and X = C(K, H), there exists a bounded real-linear operator P : L(X) → L(X) with ‖P(T)‖ ≤ ‖T‖ for every T (equivalently ‖P‖ ≤ 1), v(P(T)) = 0 for every T, P(T) = T whenever v(T) = 0, and ‖T - P(T)‖ ≤ 2 v(T) for every T ∈ L(X); moreover, an operator T ∈ L(X) satisfies v(T) = 0 if and only if there exists a continuous map L ∈ C(K, L(H)) with L(t) skew-adjoint for every t ∈ K and (Tx)(t) = L(t)(x(t)) for all x ∈ X and t ∈ K.",
+      "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.continuousMap_skew_projection",
+      "lean_statement_sha256": "386ec53e3858254aab2c802989a1e547145a64e67b02c2caf665a74ca5065be8",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexCKL2AndItsDual.continuousMap_skew_projection_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C3",
+      "id": "C3",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every compact Hausdorff space K containing a non-isolated G_δ point t₀ ∈ K and every integer d ≥ 2, the second numerical indices satisfy n'(C(K, ℓ₂ᵈ)) = 1/2 and n'(C(K, ℂ)) = 1/2.",
+      "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_eq_half",
+      "lean_statement_sha256": "86481f389a024935911d254735c1cadc16e9aa8faabf6d31053e7dcf5f6197db",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_eq_half_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C4",
+      "id": "C4",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every infinite compact metric space K and every integer d ≥ 2, the second numerical indices satisfy n'(C(K, ℓ₂ᵈ)) = 1/2 and n'(C(K, ℂ)) = 1/2.",
+      "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_metrizable_eq_half",
+      "lean_statement_sha256": "3cb250224d9ac48f29067bf288527c9c9982f84e389f2524fa61f8d855432aa1",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_metrizable_eq_half_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C5",
+      "id": "C5",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every countably infinite compact Hausdorff space K and every integer d ≥ 2, the second numerical indices satisfy n'(C(K, ℓ₂ᵈ)) = 1/2 and n'(C(K, ℂ)) = 1/2.",
+      "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_countable_eq_half",
+      "lean_statement_sha256": "bf48ef20a921bcb37b49cbd03ec9c56b3ac1b3c01089b032e0b10c4dc97ed064",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_countable_eq_half_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C6",
+      "id": "C6",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every nonempty index set Γ and every integer d ≥ 2, the second numerical index satisfies n'(ℓ₁(Γ, ℓ₂ᵈ)) ≥ 1/√2.",
+      "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ell1_ge_inv_sqrt_two",
+      "lean_statement_sha256": "31b782af5aa9d3ec81b770af742bd8caa1451a4b15cd6ba92e46b82b5c0a5586",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ell1_ge_inv_sqrt_two_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C7",
+      "id": "C7",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every nonempty index set Γ and every integer d ≥ 2, letting H = ℓ₂ᵈ and Y = ℓ₁(Γ, H), for every U ∈ L(Y) there exists W ∈ L(Y) with v(W) = 0 and ‖U - W‖ ≤ √2 v(U); moreover, an operator U ∈ L(Y) satisfies v(U) = 0 if and only if there exists a uniformly bounded family (L_j)_{j ∈ Γ} of skew-adjoint operators on H such that (Uy)_j = L_j(y_j) for all y ∈ Y and j ∈ Γ.",
+      "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.ell1_skew_characterization",
+      "lean_statement_sha256": "dc62fb7280ca8b0b987a6384baf99f9106eacf29a574291a1e18838af5123e30",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexCKL2AndItsDual.ell1_skew_characterization_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C8",
+      "id": "C8",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every real normed space X and every bounded linear operator T ∈ L(X), the Banach-space adjoint satisfies v(T*) = v(T).",
+      "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.numericalRadius_dualOp",
+      "lean_statement_sha256": "a16e84786caa8d2dabfc478484481680c6512e6c312f3ba2c65f87b08ade2a2b",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexCKL2AndItsDual.numericalRadius_dualOp_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C9",
+      "id": "C9",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For X = C(OnePoint ℕ, ℓ₂²), we have n'(X) = 1/2, n'(X*) ≥ 1/√2, n'(X) < n'(X*), and there exists a bounded linear operator T ∈ L(X) such that ‖T* + Z(X*)‖ = 1 and ‖T + Z(X)‖ = 2.",
+      "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_negative",
+      "lean_statement_sha256": "35262518d4e1ffcc6313cc4c3cfd87e345954d8b3631a398c5d59a1df9af45f7",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C10",
+      "id": "C10",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every countably infinite compact Hausdorff space K and every integer d ≥ 2, letting H = ℓ₂ᵈ and X = C(K, H), the dual X* is linearly isometrically isomorphic to ℓ₁(K, H), n'(X) = 1/2, n'(X*) ≥ 1/√2, and n'(X) < n'(X*).",
+      "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_countable_compact",
+      "lean_statement_sha256": "edaf202ccbce31a44fb34e6334d812e66960faf619f6429e5bcd3cf416456c74",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_countable_compact_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C11",
+      "id": "C11",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every integer d ≥ 2, letting H = ℓ₂ᵈ, X = C(OnePoint ℕ, H), and X₀ = c₀(H), the spaces X and X₀ are boundedly linearly isomorphic, X₀* is linearly isometrically isomorphic to ℓ₁(ℕ, H), X₀* is linearly isometrically isomorphic to X*, n'(X₀*) ≤ n'(X₀), n'(X₀) ≥ 1/√2, and n'(X) < n'(X₀).",
+      "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_c0_contrast",
+      "lean_statement_sha256": "e8bdf5ab98b50c0de6ddb20148c97f935b0eb6fcb4f22485c210eee5b27d37ea",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_c0_contrast_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C12",
+      "id": "C12",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every integer d ≥ 2 and H = ℓ₂ᵈ, there is no bounded linear projection on ℓ∞(ℕ, ℝ) onto the subspace of vanishing sequences, no bounded linear projection on ℓ∞(OnePoint ℕ, H) onto the subspace of convergent sequences, and no bounded linear projection on ℓ∞(ℕ, H) onto the subspace of vanishing sequences.",
+      "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.no_bounded_projection_ellInf_to_c0_and_c",
+      "lean_statement_sha256": "e6736d7835568bb87c45e4eba0deaeaacf60f6f449ac5a52e1b93c727a7b4d38",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexCKL2AndItsDual.no_bounded_projection_ellInf_to_c0_and_c_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.continuousMap_skew_projection",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "T and P T belong to the additive group of bounded real-linear operators on C(K,H). The residual acts as x ↦ Tx − (P T)x, so no natural subtraction occurs."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.ell1_skew_characterization",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "The residual coefficient is the real square root of the fixed positive number 2. It is positive for every U and Γ."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.ell1_skew_characterization",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "U and W are bounded real-linear endomorphisms of ℓ₁(Γ,H). Their difference is U + (−W) in that vector space, with no truncation."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_countable_compact",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The primal half and dual reciprocal use real division by 2 and √2 respectively. Both denominators are strictly positive for every K."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_countable_compact",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "The dual estimate uses only Real.sqrt 2. The radicand is positive and the root is nonzero independently of K and d."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_negative",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Both ratios for c(ℓ₂²) and its dual are in ℝ. The divisors 2 and √2 are positive. The quotient norms themselves are distances."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_negative",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "The dual bound on c(ℓ₂²)* uses the positive root of 2. No variable or potentially negative input enters the root."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.numericalRadius",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "Every evaluation satisfies 0 ≤ |f(Tx)| ≤ ‖f‖ ‖T‖ ‖x‖ = ‖T‖. Normalization and Hahn–Banach give a pair on nontrivial X. On subsingleton X the real empty supremum is zero on both X and its dual in C8."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.quotientNorm",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "K = 0 has radius zero even on the zero space, so the set contains ‖T‖. Each distance is nonnegative. The infimum requires no minimizer."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "Radii are nonnegative. On nontrivial X a norming pair gives v(I) = 1, hence 1 ≤ q(I) ≤ ‖I‖ = 1. All index claims concern nontrivial spaces. Only on the zero space is the sphere empty with real infimum zero."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_c0_contrast",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The lower bound on the inherited c₀ normed space divides real 1 by √2 > 0. No dimension or index occurs in the denominator."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_c0_contrast",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "The radicand in the bound for c₀(H) is the real constant 2 > 0, so its square root is positive for every d."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_countable_eq_half",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Both index values for countably infinite K are real halves with divisor 2 ≠ 0, including the realification of C(K,ℂ)."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_eq_half",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "At a non-isolated Gδ point each equality uses real 1 divided by positive 2, independently of the choice of point."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_ge_half",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The expression (1 / 2 : ℝ) specifies real division explicitly and its denominator is positive."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_metrizable_eq_half",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "For infinite compact metric K both right sides have real type from the index. Each divisor is 2 > 0."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ell1_ge_inv_sqrt_two",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The real ℓ₁ index bound divides by √2 > 0, independently of the cardinality of Γ."
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ell1_ge_inv_sqrt_two",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "Real.sqrt is evaluated at 2 > 0 in the ℓ₁ lower bound. Its positive value is suitable for reciprocation."
+    }
+  ]
+}

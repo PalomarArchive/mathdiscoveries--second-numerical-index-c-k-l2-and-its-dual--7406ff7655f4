@@ -1,0 +1,174 @@
+'SecondNumericalIndexCKL2AndItsDual.normingPair_apply_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.le_numericalRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_le_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_le_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_smul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.quotientNorm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.quotientNorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.quotientNorm_le_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.le_quotientNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_le_quotientNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.quotientNorm_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.exists_normingPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.quotientNorm_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_le_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.le_secondNumericalIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_mul_quotientNorm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_le_of_norm_id_add_smul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.conjOperator_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_conjOperator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.quotientNorm_conjOperator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.dualOp_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.dualOp_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.dualOp_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.dualOp_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.dualOp_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_dualOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.le_numericalRadius_dualOp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_dualOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ge_dual_of_skew_surj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.no_bounded_projection_ellInf_real_to_c0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.no_bounded_projection_ellInf_to_c0_and_c' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.isSkewAdjoint_iff_adjoint_eq_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.inner_self_eq_zero_of_isSkewAdjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.isSkewAdjoint_skewPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.skewPart_eq_self_of_isSkewAdjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_skewPart_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.symPart_inner_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.inner_symPart_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.adjoint_sub_skewPart_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_sym_add_skew_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.mulOp_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_mulOp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_mulOp_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_constFieldOp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.continuous_constFieldOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_skewField_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_skewProjection_apply_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_skewProjection_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_evalInnerDual_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_sub_skewProjection_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.continuousMap_skew_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_ge_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_stdE0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_stdE1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.inner_stdE0_stdE0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.inner_stdE1_stdE1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.inner_stdE0_stdE1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.inner_stdE1_stdE0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.quarterTurn_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_quarterTurn_apply_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.isSkewAdjoint_quarterTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.quarterTurn_stdE0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.quarterTurn_stdE1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_extremalOp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_extremalOp_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.quotientNorm_extremalOp_eq_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_eq_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.exists_nonisolated_of_compact_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_metrizable_eq_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_countable_eq_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.ell1_norm_eq_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.ell1_summable_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.ell1_hasSum_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.ell1DiagOp_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_ell1DiagOp_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.ell1_opNorm_le_of_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_blockEntry_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.ell1SkewDiag_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_ell1SkewDiag_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.norm_sub_ell1SkewDiag_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.ell1_skew_characterization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ell1_ge_inv_sqrt_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.ell1DualFun_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.onePointSpike_apply_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.onePointSpike_apply_infty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.half_lt_inv_sqrt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_countable_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.numericalRadius_c0DiagOp_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_c0_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

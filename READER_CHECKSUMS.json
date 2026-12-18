@@ -1,0 +1,38 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": "README.md",
+      "source_sha256": "3fde25e3eb41d3265704a8b6c18fdae3f88038589bfbfec2c89398e429046e2e",
+      "source_lines": 44,
+      "reader_sha256": "b4af5197bf0cecd85443b88cff954a3361960018a53173c33cc355a931458bdb",
+      "reader_lines": 46,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "SecondNumericalIndexCKL2AndItsDual/fidelity.json",
+      "source_sha256": "da994a58a1f062e1815e0b032f7509f5f43bf5ba566657d5efa925d82e345c7d",
+      "source_lines": 356,
+      "reader_sha256": "bfedfb86b879577ca5a7abe0e5d6b13d97c2365dccf45f4707ed2cacbbfda15c",
+      "reader_lines": 284,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "SecondNumericalIndexCKL2AndItsDual/receipt.json",
+      "source_sha256": "113e9379031ed14d38171bca659b9c058630370987dd0bd68f67d1fd3e72f1e1",
+      "source_lines": 2149,
+      "reader_sha256": "22ad3a28e71256433c1f47aa0905f02bde0c8d895a3793ea72a4f356966d08d1",
+      "reader_lines": 1948,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "75d53d9222e101b1a3844112bd34c32eb5dfe44c291d18f0b465ed307abedebe",
+      "source_lines": 332,
+      "reader_sha256": "b72b48c4ea0ba64f9c2fc154c310de3fa3b0b46f424b62db4af8bd6734e187bb",
+      "reader_lines": 311,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

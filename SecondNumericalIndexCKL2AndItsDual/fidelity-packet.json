@@ -1,0 +1,279 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "SecondNumericalIndexCKL2AndItsDual.IsConvergentSeq",
+      "type": "{E : Type u_1} → [inst : NormedAddCommGroup E] → ↥(lp (fun (x : OnePoint ℕ) => E) ⊤) → Prop",
+      "value": "fun {E : Type u_1} [NormedAddCommGroup E] (x : ↥(lp (fun (x : OnePoint ℕ) => E) ⊤)) =>\n  Filter.Tendsto (fun (n : ℕ) => ↑x ↑n) Filter.atTop (nhds (↑x OnePoint.infty))",
+      "value_typed": "fun {E : Type u_1} [NormedAddCommGroup E] (x : ↥(lp (fun (x : OnePoint ℕ) => E) ⊤)) =>\n  Filter.Tendsto (fun (n : ℕ) => (↑x : (i : OnePoint ℕ) → (fun (x : OnePoint ℕ) => E) i) (↑n : OnePoint ℕ)) Filter.atTop\n    (nhds ((↑x : (i : OnePoint ℕ) → (fun (x : OnePoint ℕ) => E) i) OnePoint.infty))"
+    },
+    {
+      "kind": "def",
+      "name": "SecondNumericalIndexCKL2AndItsDual.IsNormingPair",
+      "type": "{X : Type u_1} → [inst : NormedAddCommGroup X] → [inst_1 : NormedSpace ℝ X] → X → StrongDual ℝ X → Prop",
+      "value": "fun {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] (x : X) (f : StrongDual ℝ X) => ‖x‖ = 1 ∧ ‖f‖ = 1 ∧ f x = 1",
+      "value_typed": "fun {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] (x : X) (f : StrongDual ℝ X) =>\n  ‖x‖ = 1 ∧ ‖f‖ = 1 ∧ (f : X → ℝ) x = 1"
+    },
+    {
+      "equations": [
+        {
+          "name": "SecondNumericalIndexCKL2AndItsDual.IsSkewAdjoint.eq_1",
+          "statement": "∀ {d : ℕ} (L : EuclideanSpace ℝ (Fin d) →L[ℝ] EuclideanSpace ℝ (Fin d)), SecondNumericalIndexCKL2AndItsDual.IsSkewAdjoint L = ∀ (u v : EuclideanSpace ℝ (Fin d)), inner ℝ u ((L : EuclideanSpace ℝ (Fin d) → EuclideanSpace ℝ (Fin d)) v) = -inner ℝ ((L : EuclideanSpace ℝ (Fin d) → EuclideanSpace ℝ (Fin d)) u) v"
+        }
+      ],
+      "kind": "def",
+      "name": "SecondNumericalIndexCKL2AndItsDual.IsSkewAdjoint",
+      "type": "{d : ℕ} → (EuclideanSpace ℝ (Fin d) →L[ℝ] EuclideanSpace ℝ (Fin d)) → Prop",
+      "value": "fun {d : ℕ} (L : EuclideanSpace ℝ (Fin d) →L[ℝ] EuclideanSpace ℝ (Fin d)) =>\n  ∀ (u v : EuclideanSpace ℝ (Fin d)), inner ℝ u (L v) = -inner ℝ (L u) v",
+      "value_typed": "fun {d : ℕ} (L : EuclideanSpace ℝ (Fin d) →L[ℝ] EuclideanSpace ℝ (Fin d)) =>\n  ∀ (u v : EuclideanSpace ℝ (Fin d)),\n    inner ℝ u ((L : EuclideanSpace ℝ (Fin d) → EuclideanSpace ℝ (Fin d)) v) =\n      -inner ℝ ((L : EuclideanSpace ℝ (Fin d) → EuclideanSpace ℝ (Fin d)) u) v"
+    },
+    {
+      "kind": "def",
+      "name": "SecondNumericalIndexCKL2AndItsDual.IsVanishingSeq",
+      "type": "{E : Type u_1} → [inst : NormedAddCommGroup E] → ↥(lp (fun (x : ℕ) => E) ⊤) → Prop",
+      "value": "fun {E : Type u_1} [NormedAddCommGroup E] (x : ↥(lp (fun (x : ℕ) => E) ⊤)) =>\n  Filter.Tendsto (fun (n : ℕ) => ↑x n) Filter.atTop (nhds 0)",
+      "value_typed": "fun {E : Type u_1} [NormedAddCommGroup E] (x : ↥(lp (fun (x : ℕ) => E) ⊤)) =>\n  Filter.Tendsto (fun (n : ℕ) => (↑x : (i : ℕ) → (fun (x : ℕ) => E) i) n) Filter.atTop (nhds 0)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SecondNumericalIndexCKL2AndItsDual.c0Subspace.eq_1",
+          "statement": "∀ (d : ℕ), SecondNumericalIndexCKL2AndItsDual.c0Subspace d = { toFun := fun (x : C(OnePoint ℕ, EuclideanSpace ℝ (Fin d))) => (x : OnePoint ℕ → EuclideanSpace ℝ (Fin d)) OnePoint.infty, map_add' := ⋯, map_smul' := ⋯ }.ker"
+        }
+      ],
+      "kind": "def",
+      "name": "SecondNumericalIndexCKL2AndItsDual.c0Subspace",
+      "type": "(d : ℕ) → Submodule ℝ C(OnePoint ℕ, EuclideanSpace ℝ (Fin d))",
+      "value": "fun (d : ℕ) =>\n  { toFun := fun (x : C(OnePoint ℕ, EuclideanSpace ℝ (Fin d))) => x OnePoint.infty, map_add' := ⋯, map_smul' := ⋯ }.ker",
+      "value_typed": "fun (d : ℕ) =>\n  {\n      toFun := fun (x : C(OnePoint ℕ, EuclideanSpace ℝ (Fin d))) =>\n        (x : OnePoint ℕ → EuclideanSpace ℝ (Fin d)) OnePoint.infty,\n      map_add' := ⋯, map_smul' := ⋯ }.ker"
+    },
+    {
+      "equations": [
+        {
+          "name": "SecondNumericalIndexCKL2AndItsDual.dualOp.eq_1",
+          "statement": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] (T : X →L[ℝ] X), SecondNumericalIndexCKL2AndItsDual.dualOp T = ((ContinuousLinearMap.compL ℝ X X ℝ).flip : (X →L[ℝ] X) → (X →L[ℝ] ℝ) →L[ℝ] X →L[ℝ] ℝ) T"
+        }
+      ],
+      "kind": "def",
+      "name": "SecondNumericalIndexCKL2AndItsDual.dualOp",
+      "type": "{X : Type u_1} →\n  [inst : NormedAddCommGroup X] → [inst_1 : NormedSpace ℝ X] → (X →L[ℝ] X) → StrongDual ℝ X →L[ℝ] StrongDual ℝ X",
+      "value": "fun {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] (T : X →L[ℝ] X) =>\n  (ContinuousLinearMap.compL ℝ X X ℝ).flip T",
+      "value_typed": "fun {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] (T : X →L[ℝ] X) =>\n  ((ContinuousLinearMap.compL ℝ X X ℝ).flip : (X →L[ℝ] X) → (X →L[ℝ] ℝ) →L[ℝ] X →L[ℝ] ℝ) T"
+    },
+    {
+      "kind": "def",
+      "name": "SecondNumericalIndexCKL2AndItsDual.numericalRadius",
+      "type": "{X : Type u_1} → [inst : NormedAddCommGroup X] → [inst_1 : NormedSpace ℝ X] → (X →L[ℝ] X) → ℝ",
+      "value": "fun {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] (T : X →L[ℝ] X) =>\n  sSup {a : ℝ | ∃ (x : X) (f : StrongDual ℝ X), SecondNumericalIndexCKL2AndItsDual.IsNormingPair x f ∧ a = |f (T x)|}",
+      "value_typed": "fun {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] (T : X →L[ℝ] X) =>\n  sSup\n    {a : ℝ |\n      ∃ (x : X) (f : StrongDual ℝ X),\n        SecondNumericalIndexCKL2AndItsDual.IsNormingPair x f ∧ a = |(f : X → ℝ) ((T : X → X) x)|}"
+    },
+    {
+      "equations": [
+        {
+          "name": "SecondNumericalIndexCKL2AndItsDual.quotientNorm.eq_1",
+          "statement": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] (T : X →L[ℝ] X), SecondNumericalIndexCKL2AndItsDual.quotientNorm T = sInf {a : ℝ | ∃ (K : X →L[ℝ] X), SecondNumericalIndexCKL2AndItsDual.numericalRadius K = 0 ∧ a = ‖T - K‖}"
+        }
+      ],
+      "kind": "def",
+      "name": "SecondNumericalIndexCKL2AndItsDual.quotientNorm",
+      "type": "{X : Type u_1} → [inst : NormedAddCommGroup X] → [inst_1 : NormedSpace ℝ X] → (X →L[ℝ] X) → ℝ",
+      "value": "fun {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] (T : X →L[ℝ] X) =>\n  sInf {a : ℝ | ∃ (K : X →L[ℝ] X), SecondNumericalIndexCKL2AndItsDual.numericalRadius K = 0 ∧ a = ‖T - K‖}"
+    },
+    {
+      "kind": "def",
+      "name": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex",
+      "type": "(X : Type u_2) → [inst : NormedAddCommGroup X] → [NormedSpace ℝ X] → ℝ",
+      "value": "fun (X : Type u_2) [NormedAddCommGroup X] [NormedSpace ℝ X] =>\n  sInf\n    {a : ℝ |\n      ∃ (T : X →L[ℝ] X),\n        SecondNumericalIndexCKL2AndItsDual.quotientNorm T = 1 ∧\n          a = SecondNumericalIndexCKL2AndItsDual.numericalRadius T}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.ell1_skew_characterization",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_countable_compact",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_countable_compact",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_negative",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_negative",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.numericalRadius",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.quotientNorm",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_c0_contrast",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_c0_contrast",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_countable_eq_half",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_eq_half",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_ge_half",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_metrizable_eq_half",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ell1_ge_inv_sqrt_two",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ell1_ge_inv_sqrt_two",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "SecondNumericalIndexCKL2AndItsDual.continuousMap_skew_projection",
+      "statement": "∀ {K : Type u_1} [inst : TopologicalSpace K] [inst_1 : CompactSpace K] [inst_2 : T2Space K] [Nonempty K] {d : ℕ}, 2 ≤ d → (∃ (P : (C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))), (∀ (T : C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))), ‖P T‖ ≤ ‖T‖) ∧ (∀ (T : C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))), SecondNumericalIndexCKL2AndItsDual.numericalRadius (P T) = 0) ∧ (∀ (T : C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))), SecondNumericalIndexCKL2AndItsDual.numericalRadius T = 0 → P T = T) ∧ ∀ (T : C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))), ‖T - P T‖ ≤ 2 * SecondNumericalIndexCKL2AndItsDual.numericalRadius T) ∧ ∀ (T : C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))), SecondNumericalIndexCKL2AndItsDual.numericalRadius T = 0 ↔ ∃ (L : C(K, EuclideanSpace ℝ (Fin d) →L[ℝ] EuclideanSpace ℝ (Fin d))), (∀ (t : K), SecondNumericalIndexCKL2AndItsDual.IsSkewAdjoint (L t)) ∧ ∀ (x : C(K, EuclideanSpace ℝ (Fin d))) (t : K), (T x) t = (L t) (x t)",
+      "statement_sha256": "386ec53e3858254aab2c802989a1e547145a64e67b02c2caf665a74ca5065be8",
+      "statement_typed": "∀ {K : Type u_1} [inst : TopologicalSpace K] [inst_1 : CompactSpace K] [inst_2 : T2Space K] [Nonempty K] {d : ℕ}, 2 ≤ d → (∃ (P : (C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))), (∀ (T : C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))), ‖(P : (C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))) → C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))) T‖ ≤ ‖T‖) ∧ (∀ (T : C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))), SecondNumericalIndexCKL2AndItsDual.numericalRadius ((P : (C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))) → C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))) T) = 0) ∧ (∀ (T : C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))), SecondNumericalIndexCKL2AndItsDual.numericalRadius T = 0 → (P : (C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))) → C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))) T = T) ∧ ∀ (T : C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))), ‖T - (P : (C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))) → C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))) T‖ ≤ 2 * SecondNumericalIndexCKL2AndItsDual.numericalRadius T) ∧ ∀ (T : C(K, EuclideanSpace ℝ (Fin d)) →L[ℝ] C(K, EuclideanSpace ℝ (Fin d))), SecondNumericalIndexCKL2AndItsDual.numericalRadius T = 0 ↔ ∃ (L : C(K, EuclideanSpace ℝ (Fin d) →L[ℝ] EuclideanSpace ℝ (Fin d))), (∀ (t : K), SecondNumericalIndexCKL2AndItsDual.IsSkewAdjoint ((L : K → EuclideanSpace ℝ (Fin d) →L[ℝ] EuclideanSpace ℝ (Fin d)) t)) ∧ ∀ (x : C(K, EuclideanSpace ℝ (Fin d))) (t : K), ((T : C(K, EuclideanSpace ℝ (Fin d)) → C(K, EuclideanSpace ℝ (Fin d))) x : K → EuclideanSpace ℝ (Fin d)) t = ((L : K → EuclideanSpace ℝ (Fin d) →L[ℝ] EuclideanSpace ℝ (Fin d)) t : EuclideanSpace ℝ (Fin d) → EuclideanSpace ℝ (Fin d)) ((x : K → EuclideanSpace ℝ (Fin d)) t)"
+    },
+    {
+      "name": "SecondNumericalIndexCKL2AndItsDual.ell1_skew_characterization",
+      "statement": "∀ {Γ : Type u_1} [Nonempty Γ] {d : ℕ}, 2 ≤ d → (∀ (U : ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1) →L[ℝ] ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1)), ∃ (W : ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1) →L[ℝ] ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1)), SecondNumericalIndexCKL2AndItsDual.numericalRadius W = 0 ∧ ‖U - W‖ ≤ √2 * SecondNumericalIndexCKL2AndItsDual.numericalRadius U) ∧ ∀ (U : ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1) →L[ℝ] ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1)), SecondNumericalIndexCKL2AndItsDual.numericalRadius U = 0 ↔ ∃ (L : Γ → EuclideanSpace ℝ (Fin d) →L[ℝ] EuclideanSpace ℝ (Fin d)), (∃ (C : ℝ), ∀ (j : Γ), ‖L j‖ ≤ C) ∧ (∀ (j : Γ), SecondNumericalIndexCKL2AndItsDual.IsSkewAdjoint (L j)) ∧ ∀ (y : ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1)) (j : Γ), ↑(U y) j = (L j) (↑y j)",
+      "statement_sha256": "dc62fb7280ca8b0b987a6384baf99f9106eacf29a574291a1e18838af5123e30",
+      "statement_typed": "∀ {Γ : Type u_1} [Nonempty Γ] {d : ℕ}, 2 ≤ d → (∀ (U : ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1) →L[ℝ] ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1)), ∃ (W : ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1) →L[ℝ] ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1)), SecondNumericalIndexCKL2AndItsDual.numericalRadius W = 0 ∧ ‖U - W‖ ≤ √2 * SecondNumericalIndexCKL2AndItsDual.numericalRadius U) ∧ ∀ (U : ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1) →L[ℝ] ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1)), SecondNumericalIndexCKL2AndItsDual.numericalRadius U = 0 ↔ ∃ (L : Γ → EuclideanSpace ℝ (Fin d) →L[ℝ] EuclideanSpace ℝ (Fin d)), (∃ (C : ℝ), ∀ (j : Γ), ‖L j‖ ≤ C) ∧ (∀ (j : Γ), SecondNumericalIndexCKL2AndItsDual.IsSkewAdjoint (L j)) ∧ ∀ (y : ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1)) (j : Γ), (↑((U : ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1) → ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1)) y) : (i : Γ) → (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) i) j = (L j : EuclideanSpace ℝ (Fin d) → EuclideanSpace ℝ (Fin d)) ((↑y : (i : Γ) → (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) i) j)"
+    },
+    {
+      "name": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_countable_compact",
+      "statement": "∀ {K : Type u_1} [inst : TopologicalSpace K] [inst_1 : CompactSpace K] [T2Space K] [Countable K] [Infinite K] {d : ℕ}, 2 ≤ d → Nonempty (StrongDual ℝ C(K, EuclideanSpace ℝ (Fin d)) ≃ₗᵢ[ℝ] ↥(lp (fun (x : K) => EuclideanSpace ℝ (Fin d)) 1)) ∧ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex C(K, EuclideanSpace ℝ (Fin d)) = 1 / 2 ∧ 1 / √2 ≤ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex (StrongDual ℝ C(K, EuclideanSpace ℝ (Fin d))) ∧ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex C(K, EuclideanSpace ℝ (Fin d)) < SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex (StrongDual ℝ C(K, EuclideanSpace ℝ (Fin d)))",
+      "statement_sha256": "edaf202ccbce31a44fb34e6334d812e66960faf619f6429e5bcd3cf416456c74"
+    },
+    {
+      "name": "SecondNumericalIndexCKL2AndItsDual.klmm_problem_9_4_negative",
+      "statement": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex C(OnePoint ℕ, EuclideanSpace ℝ (Fin 2)) = 1 / 2 ∧ 1 / √2 ≤ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex (StrongDual ℝ C(OnePoint ℕ, EuclideanSpace ℝ (Fin 2))) ∧ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex C(OnePoint ℕ, EuclideanSpace ℝ (Fin 2)) < SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex (StrongDual ℝ C(OnePoint ℕ, EuclideanSpace ℝ (Fin 2))) ∧ ∃ (T : C(OnePoint ℕ, EuclideanSpace ℝ (Fin 2)) →L[ℝ] C(OnePoint ℕ, EuclideanSpace ℝ (Fin 2))), SecondNumericalIndexCKL2AndItsDual.quotientNorm (SecondNumericalIndexCKL2AndItsDual.dualOp T) = 1 ∧ SecondNumericalIndexCKL2AndItsDual.quotientNorm T = 2",
+      "statement_sha256": "35262518d4e1ffcc6313cc4c3cfd87e345954d8b3631a398c5d59a1df9af45f7"
+    },
+    {
+      "name": "SecondNumericalIndexCKL2AndItsDual.no_bounded_projection_ellInf_to_c0_and_c",
+      "statement": "∀ {d : ℕ}, 2 ≤ d → (¬∃ (Q : ↥(lp (fun (x : ℕ) => ℝ) ⊤) →L[ℝ] ↥(lp (fun (x : ℕ) => ℝ) ⊤)), (∀ (x : ↥(lp (fun (x : ℕ) => ℝ) ⊤)), SecondNumericalIndexCKL2AndItsDual.IsVanishingSeq (Q x)) ∧ ∀ (x : ↥(lp (fun (x : ℕ) => ℝ) ⊤)), SecondNumericalIndexCKL2AndItsDual.IsVanishingSeq x → Q x = x) ∧ (¬∃ (P : ↥(lp (fun (x : OnePoint ℕ) => EuclideanSpace ℝ (Fin d)) ⊤) →L[ℝ] ↥(lp (fun (x : OnePoint ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)), (∀ (x : ↥(lp (fun (x : OnePoint ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)), SecondNumericalIndexCKL2AndItsDual.IsConvergentSeq (P x)) ∧ ∀ (x : ↥(lp (fun (x : OnePoint ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)), SecondNumericalIndexCKL2AndItsDual.IsConvergentSeq x → P x = x) ∧ ¬∃ (P₀ : ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) ⊤) →L[ℝ] ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)), (∀ (x : ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)), SecondNumericalIndexCKL2AndItsDual.IsVanishingSeq (P₀ x)) ∧ ∀ (x : ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)), SecondNumericalIndexCKL2AndItsDual.IsVanishingSeq x → P₀ x = x",
+      "statement_sha256": "e6736d7835568bb87c45e4eba0deaeaacf60f6f449ac5a52e1b93c727a7b4d38",
+      "statement_typed": "∀ {d : ℕ}, 2 ≤ d → (¬∃ (Q : ↥(lp (fun (x : ℕ) => ℝ) ⊤) →L[ℝ] ↥(lp (fun (x : ℕ) => ℝ) ⊤)), (∀ (x : ↥(lp (fun (x : ℕ) => ℝ) ⊤)), SecondNumericalIndexCKL2AndItsDual.IsVanishingSeq ((Q : ↥(lp (fun (x : ℕ) => ℝ) ⊤) → ↥(lp (fun (x : ℕ) => ℝ) ⊤)) x)) ∧ ∀ (x : ↥(lp (fun (x : ℕ) => ℝ) ⊤)), SecondNumericalIndexCKL2AndItsDual.IsVanishingSeq x → (Q : ↥(lp (fun (x : ℕ) => ℝ) ⊤) → ↥(lp (fun (x : ℕ) => ℝ) ⊤)) x = x) ∧ (¬∃ (P : ↥(lp (fun (x : OnePoint ℕ) => EuclideanSpace ℝ (Fin d)) ⊤) →L[ℝ] ↥(lp (fun (x : OnePoint ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)), (∀ (x : ↥(lp (fun (x : OnePoint ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)), SecondNumericalIndexCKL2AndItsDual.IsConvergentSeq ((P : ↥(lp (fun (x : OnePoint ℕ) => EuclideanSpace ℝ (Fin d)) ⊤) → ↥(lp (fun (x : OnePoint ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)) x)) ∧ ∀ (x : ↥(lp (fun (x : OnePoint ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)), SecondNumericalIndexCKL2AndItsDual.IsConvergentSeq x → (P : ↥(lp (fun (x : OnePoint ℕ) => EuclideanSpace ℝ (Fin d)) ⊤) → ↥(lp (fun (x : OnePoint ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)) x = x) ∧ ¬∃ (P₀ : ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) ⊤) →L[ℝ] ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)), (∀ (x : ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)), SecondNumericalIndexCKL2AndItsDual.IsVanishingSeq ((P₀ : ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) ⊤) → ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)) x)) ∧ ∀ (x : ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)), SecondNumericalIndexCKL2AndItsDual.IsVanishingSeq x → (P₀ : ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) ⊤) → ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) ⊤)) x = x"
+    },
+    {
+      "name": "SecondNumericalIndexCKL2AndItsDual.numericalRadius_dualOp",
+      "statement": "∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X] (T : X →L[ℝ] X), SecondNumericalIndexCKL2AndItsDual.numericalRadius (SecondNumericalIndexCKL2AndItsDual.dualOp T) = SecondNumericalIndexCKL2AndItsDual.numericalRadius T",
+      "statement_sha256": "a16e84786caa8d2dabfc478484481680c6512e6c312f3ba2c65f87b08ade2a2b"
+    },
+    {
+      "name": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_c0_contrast",
+      "statement": "∀ {d : ℕ}, 2 ≤ d → Nonempty (C(OnePoint ℕ, EuclideanSpace ℝ (Fin d)) ≃L[ℝ] ↥(SecondNumericalIndexCKL2AndItsDual.c0Subspace d)) ∧ Nonempty (StrongDual ℝ ↥(SecondNumericalIndexCKL2AndItsDual.c0Subspace d) ≃ₗᵢ[ℝ] ↥(lp (fun (x : ℕ) => EuclideanSpace ℝ (Fin d)) 1)) ∧ Nonempty (StrongDual ℝ ↥(SecondNumericalIndexCKL2AndItsDual.c0Subspace d) ≃ₗᵢ[ℝ] StrongDual ℝ C(OnePoint ℕ, EuclideanSpace ℝ (Fin d))) ∧ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex (StrongDual ℝ ↥(SecondNumericalIndexCKL2AndItsDual.c0Subspace d)) ≤ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex ↥(SecondNumericalIndexCKL2AndItsDual.c0Subspace d) ∧ 1 / √2 ≤ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex ↥(SecondNumericalIndexCKL2AndItsDual.c0Subspace d) ∧ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex C(OnePoint ℕ, EuclideanSpace ℝ (Fin d)) < SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex ↥(SecondNumericalIndexCKL2AndItsDual.c0Subspace d)",
+      "statement_sha256": "e8bdf5ab98b50c0de6ddb20148c97f935b0eb6fcb4f22485c210eee5b27d37ea"
+    },
+    {
+      "name": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_countable_eq_half",
+      "statement": "∀ {K : Type u_1} [inst : TopologicalSpace K] [inst_1 : CompactSpace K] [T2Space K] [Countable K] [Infinite K] {d : ℕ}, 2 ≤ d → SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex C(K, EuclideanSpace ℝ (Fin d)) = 1 / 2 ∧ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex C(K, ℂ) = 1 / 2",
+      "statement_sha256": "bf48ef20a921bcb37b49cbd03ec9c56b3ac1b3c01089b032e0b10c4dc97ed064"
+    },
+    {
+      "name": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_eq_half",
+      "statement": "∀ {K : Type u_1} [inst : TopologicalSpace K] [inst_1 : CompactSpace K] [T2Space K] {t₀ : K}, ¬IsOpen {t₀} → IsGδ {t₀} → ∀ {d : ℕ}, 2 ≤ d → SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex C(K, EuclideanSpace ℝ (Fin d)) = 1 / 2 ∧ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex C(K, ℂ) = 1 / 2",
+      "statement_sha256": "86481f389a024935911d254735c1cadc16e9aa8faabf6d31053e7dcf5f6197db"
+    },
+    {
+      "name": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_ge_half",
+      "statement": "∀ {K : Type u_1} [inst : TopologicalSpace K] [inst_1 : CompactSpace K] [T2Space K] [Nonempty K] {d : ℕ}, 2 ≤ d → 1 / 2 ≤ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex C(K, EuclideanSpace ℝ (Fin d))",
+      "statement_sha256": "19386dee05149dcb972c596fd006a888f41b43822656f812d2612dfebbadae21"
+    },
+    {
+      "name": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_metrizable_eq_half",
+      "statement": "∀ {K : Type u_1} [inst : MetricSpace K] [inst_1 : CompactSpace K] [Infinite K] {d : ℕ}, 2 ≤ d → SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex C(K, EuclideanSpace ℝ (Fin d)) = 1 / 2 ∧ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex C(K, ℂ) = 1 / 2",
+      "statement_sha256": "3cb250224d9ac48f29067bf288527c9c9982f84e389f2524fa61f8d855432aa1"
+    },
+    {
+      "name": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_ell1_ge_inv_sqrt_two",
+      "statement": "∀ {Γ : Type u_1} [Nonempty Γ] {d : ℕ}, 2 ≤ d → 1 / √2 ≤ SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex ↥(lp (fun (x : Γ) => EuclideanSpace ℝ (Fin d)) 1)",
+      "statement_sha256": "31b782af5aa9d3ec81b770af742bd8caa1451a4b15cd6ba92e46b82b5c0a5586"
+    }
+  ]
+}
