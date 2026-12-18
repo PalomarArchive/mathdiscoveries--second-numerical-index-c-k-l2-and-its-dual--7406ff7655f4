@@ -36,9 +36,9 @@ sources:
   - title: "The Second Numerical Index of C(K, l2^d) and Its Dual"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/second-numerical-index-c-k-l2-and-its-dual"
+    id: "https://doi.org/10.5281/zenodo.25377687"
     type: paper
-    location: "https://mathdiscoveries.org/results/second-numerical-index-c-k-l2-and-its-dual"
+    location: "https://doi.org/10.5281/zenodo.25377687"
     relationship: formalizes
     author_endorsement: participated
     note: >-
@@ -49,6 +49,7 @@ sources:
       documented in SecondNumericalIndexCKL2AndItsDual/BARRIERS.md. Generated
       and checked by AI systems. No human mathematician has yet refereed the
       proof.
+      Companion page: https://mathdiscoveries.org/results/second-numerical-index-c-k-l2-and-its-dual.
   - title: "On a second numerical index for Banach spaces"
     authors:
       - "Sun Kwang Kim"
