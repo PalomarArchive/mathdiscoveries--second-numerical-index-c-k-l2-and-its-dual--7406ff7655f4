@@ -14,7 +14,7 @@
       "path": "SecondNumericalIndexCKL2AndItsDual/fidelity.json",
       "source_sha256": "da994a58a1f062e1815e0b032f7509f5f43bf5ba566657d5efa925d82e345c7d",
       "source_lines": 356,
-      "reader_sha256": "c78d8cb66e54efdaed4e962a8321b6fd1dc168127db95bd340f10ef7c40e0d03",
+      "reader_sha256": "7822e34ad188932b87bf9a46320ca09077a4eaec84d2471f537ee1395dd8f3d3",
       "reader_lines": 284,
       "summary": "standalone reader metadata export"
     },
@@ -22,7 +22,7 @@
       "path": "SecondNumericalIndexCKL2AndItsDual/receipt.json",
       "source_sha256": "113e9379031ed14d38171bca659b9c058630370987dd0bd68f67d1fd3e72f1e1",
       "source_lines": 2149,
-      "reader_sha256": "22ad3a28e71256433c1f47aa0905f02bde0c8d895a3793ea72a4f356966d08d1",
+      "reader_sha256": "9dba573442f33e1357ebdedc8b042fd44ae909b6274fe20f6aabaf9b0a633d53",
       "reader_lines": 1948,
       "summary": "standalone reader metadata export"
     },
@@ -40,6 +40,242 @@
       "source_lines": 31,
       "reader_sha256": "e2dfbe829eb8b2133687d2e1935fc9f6649d28de498e7a9b00de90127eaaac97",
       "reader_lines": 32
+    },
+    {
+      "path": "Challenge.lean",
+      "source_sha256": "1b9b3d06f39b2dbcdfe1ef19ccff2fb417f5700ba42bb4c8a4c879ff47b4383c",
+      "source_lines": 209,
+      "reader_sha256": "077381c819b2b80d72c8c4328335ab8d77948912ed32b0edc0b98565f9ab01bc",
+      "reader_lines": 209,
+      "dossier_sha256": "1b9b3d06f39b2dbcdfe1ef19ccff2fb417f5700ba42bb4c8a4c879ff47b4383c",
+      "summary": "comment-only docstring clarification (Prop. 5.1 / Lemma 5.2 attribution)",
+      "dossier_code_sha256": "cbe8869d0c3a663f260661e12bf78cccfedcec0b56836a014782d8f6173e5bac",
+      "dossier_doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SecondNumericalIndexCKL2AndItsDual.lean",
+      "source_sha256": "85aed3dd4c102e6ee6180a169f4f47b1f8c3d9ffb356f443cebecb195ee35961",
+      "source_lines": 32,
+      "reader_sha256": "26a37dde8400973df237d777f6b4d00cd217d7acaab69cac30632128be5cbbfb",
+      "reader_lines": 32,
+      "dossier_sha256": "85aed3dd4c102e6ee6180a169f4f47b1f8c3d9ffb356f443cebecb195ee35961",
+      "summary": "comment-only docstring clarification (Prop. 5.1 / Lemma 5.2 attribution)",
+      "dossier_code_sha256": "3dc244bf9e9710963d9e2c3e8f62105c859585bf7df3672b2a60d728c3b55929",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SecondNumericalIndexCKL2AndItsDual/DualAndProblem94.lean",
+      "source_sha256": "4b0296bac4dd1c37f93a65c7d642588bfaa97e193f0f93d2ed79bc14493d9354",
+      "source_lines": 1245,
+      "reader_sha256": "69ae5535df1c0cb226818e9d9491a5509e1189edc62dedf93840d6eed63e1179",
+      "reader_lines": 1245,
+      "dossier_sha256": "4b0296bac4dd1c37f93a65c7d642588bfaa97e193f0f93d2ed79bc14493d9354",
+      "summary": "comment-only docstring clarification (Prop. 5.1 / Lemma 5.2 attribution)",
+      "dossier_code_sha256": "40f4de572d99e2dbc66ce156cabcead5bd60fa51df925a6922504f93db546712",
+      "dossier_doc_slots": [
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ],
+        [
+          518,
+          false,
+          "decl_doc"
+        ],
+        [
+          526,
+          false,
+          "decl_doc"
+        ],
+        [
+          749,
+          false,
+          "decl_doc"
+        ],
+        [
+          751,
+          false,
+          "decl_doc"
+        ],
+        [
+          764,
+          false,
+          "decl_doc"
+        ],
+        [
+          859,
+          false,
+          "decl_doc"
+        ],
+        [
+          932,
+          false,
+          "decl_doc"
+        ],
+        [
+          964,
+          false,
+          "decl_doc"
+        ],
+        [
+          1040,
+          false,
+          "decl_doc"
+        ],
+        [
+          1132,
+          false,
+          "decl_doc"
+        ]
+      ]
     }
   ]
 }
