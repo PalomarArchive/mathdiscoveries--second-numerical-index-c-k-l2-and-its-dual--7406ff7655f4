@@ -24,7 +24,7 @@ public import Mathlib.Tactic.Ring
 set_option autoImplicit false
 
 /-!
-# Headline Theorem 1(2): Sharpness `n'(C(K, ℓ₂ᵈ)) = n'(C(K, ℂ)) = 1/2` at a Non-Isolated `G_δ` Point
+# Headline Theorem 1(2): Sharpness `n'(C(K, ℓ₂ᵈ)) = n'(C(K, ℂ)_ℝ) = 1/2` at a Non-Isolated `G_δ` Point
 
 Proves:
 - Existence of a continuous separator `p : C(K, ℝ)` with `0 ≤ p ≤ 1` and `p⁻¹({0}) = {t₀}`;

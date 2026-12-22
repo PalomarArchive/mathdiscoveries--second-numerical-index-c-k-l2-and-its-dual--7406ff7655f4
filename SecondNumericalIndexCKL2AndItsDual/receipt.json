@@ -291,7 +291,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "SecondNumericalIndexCKL2AndItsDual/Sanity.lean",
   "source_files": 11,
-  "sources_sha256": "dda9d18ef895b43bf8d3d8e6e901ce52fe484c0f3812c7fb2b658c89babebdd8",
+  "sources_sha256": "3bd1f6611d4622f0f9fc348b4a9e442b065cb5dc415de4c67ebf825d98ea66f7",
   "per_file_sha256": {
     "SecondNumericalIndexCKL2AndItsDual.lean": "85aed3dd4c102e6ee6180a169f4f47b1f8c3d9ffb356f443cebecb195ee35961",
     "SecondNumericalIndexCKL2AndItsDual/Basic.lean": "8668e8c8cb607490083663c6e309adaae8493453530fcdd0476d3592068a7c3f",

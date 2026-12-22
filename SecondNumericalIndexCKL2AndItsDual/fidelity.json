@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "SecondNumericalIndexCKL2AndItsDual",
   "spec_module": "Challenge",
-  "sources_sha256": "dda9d18ef895b43bf8d3d8e6e901ce52fe484c0f3812c7fb2b658c89babebdd8",
+  "sources_sha256": "3bd1f6611d4622f0f9fc348b4a9e442b065cb5dc415de4c67ebf825d98ea66f7",
   "verdict": "PASS",
   "blocking_reds": 0,
   "scope": {
