@@ -6,22 +6,19 @@ project:
   description: >-
     For finite-dimensional real Hilbert spaces H = l2^d (d >= 2), we prove in
     pure-kernel Lean 4 + Mathlib (12 of 12 compared results: 8 main theorems,
-    2 direct corollaries, 2 supporting results; zero sorry in the proved
-    library, zero native_decide, standard axioms only):
-    n'(C(K, H)) >= 1/2 for every nonempty compact Hausdorff K with a
-    contractive linear projection onto Z(C(K, H)) and continuous skew-adjoint
+    2 direct corollaries, 2 supporting results; zero sorry, zero native_decide,
+    standard axioms only): n'(C(K, H)) >= 1/2 for nonempty compact Hausdorff K
+    with a contractive linear projection onto Z(C(K, H)) and skew-adjoint
     multiplier characterization; sharp equality n'(C(K, l2^d)) = n'(C(K, C)_R) =
-    1/2 (with C(K, C)_R regarded as a real Banach space) whenever K has a non-isolated G_delta point (including infinite compact
-    metric and countably infinite compact Hausdorff spaces, partially answering
-    KLMM Problem 9.6); n'(l1(Gamma, H)) >= 1/sqrt(2) for nonempty Gamma;
-    isometric dual C(K, H)* ~= l1(K, H) and strict dual separation n'(X*) >
-    n'(X) for every countably infinite compact Hausdorff K (settling KLMM
-    Problem 9.4 negatively); an explicit adjoint quotient-norm drop ||T* +
-    Z(X*)|| = 1 < 2
-    = ||T + Z(X)|| on c(l2^2); elementary v(T*) = v(T); the isomorphic contrast
-    c(H) ~= c0(H) with n'(c0(H)) >= 1/sqrt(2) > 1/2; and Phillips-Whitley
-    noncomplementation in l_infty. No human mathematician has yet refereed the
-    proof. https://mathdiscoveries.org/results/second-numerical-index-c-k-l2-and-its-dual
+    1/2 (C(K, C)_R regarded as a real space) whenever K has a non-isolated
+    G_delta point (partially answering KLMM Problem 9.6); n'(l1(Gamma, H)) >=
+    1/sqrt(2); isometric dual C(K, H)* ~= l1(K, H) and strict dual separation
+    n'(X*) > n'(X) for countably infinite compact Hausdorff K (settling KLMM
+    Problem 9.4 negatively); adjoint quotient-norm drop ||T* + Z(X*)|| = 1 < 2
+    = ||T + Z(X)|| on c(l2^2); v(T*) = v(T); isomorphic contrast c(H) ~= c0(H)
+    with n'(c0(H)) >= 1/sqrt(2) > 1/2; and Phillips-Whitley noncomplementation
+    in l_infty. No human mathematician has yet refereed the proof.
+    https://mathdiscoveries.org/results/second-numerical-index-c-k-l2-and-its-dual
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
