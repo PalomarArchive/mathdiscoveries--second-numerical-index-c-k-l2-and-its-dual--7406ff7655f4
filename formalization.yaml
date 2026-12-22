@@ -212,10 +212,12 @@ fidelity:
   divergences: >-
     None on the 12 compared results (8 main theorems, 2 direct corollaries, 2
     supporting results) in Challenge.lean. Conditional exact
-    values sqrt(243/343) = 9*sqrt(21)/49, compact spaces without a non-isolated
-    G_delta point, infinite-dimensional Hilbert fibres, and general complex
-    spaces outside C(K, C) remain outside Challenge.lean (see
-    SecondNumericalIndexCKL2AndItsDual/BARRIERS.md).
+    values sqrt(243/343) = 9*sqrt(21)/49, exact-value classification for compact
+    spaces without a non-isolated G_delta point (where Claims 1 and 2 still
+    apply whenever K is nonempty compact Hausdorff), infinite-dimensional
+    Hilbert fibres for fibre-dependent results (while Claim 8 applies to every
+    real normed space), and general complex spaces outside C(K, C)_R remain
+    outside Challenge.lean (see SecondNumericalIndexCKL2AndItsDual/BARRIERS.md).
 
 review:
   status: agent-reviewed

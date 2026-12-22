@@ -21,7 +21,7 @@ public import Mathlib.Topology.GDelta.Basic
 set_option autoImplicit false
 
 /-! Headline statements for KLMM Problems 9.4 and 9.6, the adjoint
-quotient-norm drop before Lemma 5.3, the `c₀(H)` isomorphic contrast, and
+quotient-norm drop (answering the KLMM Prop. 5.1 / Lemma 5.2 question), the `c₀(H)` isomorphic contrast, and
 Phillips–Whitley noncomplementation of `c₀` and `c(H)` in their biduals. -/
 
 @[expose] public section
@@ -152,7 +152,7 @@ theorem numericalRadius_dualOp
     {X : Type*} [NormedAddCommGroup X] [NormedSpace ℝ X] (T : X →L[ℝ] X) :
     numericalRadius (dualOp T) = numericalRadius T := by sorry
 
-/-- Headline Theorem 2(2)-(3) (Problem 9.4 & Lemma 5.3 adjoint drop) on `c(l2^2)`. -/
+/-- Headline Theorem 2(2)-(3) (Problem 9.4 & adjoint quotient-norm drop, answering the KLMM Prop. 5.1 / Lemma 5.2 question) on `c(l2^2)`. -/
 theorem klmm_problem_9_4_negative :
     secondNumericalIndex C(OnePoint ℕ, EuclideanSpace ℝ (Fin 2)) = 1 / 2 ∧
       1 / Real.sqrt 2 ≤

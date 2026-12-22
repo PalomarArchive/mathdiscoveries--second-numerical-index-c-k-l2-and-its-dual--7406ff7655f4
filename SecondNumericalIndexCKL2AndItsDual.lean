@@ -22,7 +22,7 @@ Root library module re-exporting all definitions and theorems establishing:
   projection onto `Z(C(K, ℓ₂ᵈ))`, and sharp equality `n'(C(K, ℓ₂ᵈ)) = n'(C(K, ℂ)) = 1/2` whenever
   `K` has a non-isolated `G_δ` point (including all infinite compact metrizable and countably
   infinite compact Hausdorff spaces);
-- Headline Theorem 2(1)–(4) (KLMM Problem 9.4 & Lemma 5.3 adjoint drop): `n'(ℓ₁(Γ, ℓ₂ᵈ)) ≥ 1/√2`,
+- Headline Theorem 2(1)–(4) (KLMM Problem 9.4 & adjoint quotient-norm drop, answering the Prop. 5.1 / Lemma 5.2 question): `n'(ℓ₁(Γ, ℓ₂ᵈ)) ≥ 1/√2`,
   isometric dual `C(K, ℓ₂ᵈ)* ≃ₗᵢ ℓ₁(K, ℓ₂ᵈ)` for countable compact Hausdorff `K`, strict dual
   separation `n'(X*) > n'(X)`, explicit adjoint drop `‖T* + Z(X*)‖ = 1 < 2 = ‖T + Z(X)‖` on
   `c(ℓ₂²)`, and the isomorphic contrast `c(H) ≃L c₀(H)` with `n'(c₀(H)) ≥ n'(c₀(H)*) ≥ 1/√2 > 1/2`;

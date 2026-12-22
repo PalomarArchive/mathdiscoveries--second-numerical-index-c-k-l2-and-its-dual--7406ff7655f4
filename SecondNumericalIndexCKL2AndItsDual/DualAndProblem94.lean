@@ -582,7 +582,7 @@ theorem half_lt_inv_sqrt_two : (1 / 2 : ℝ) < 1 / Real.sqrt 2 := by
   rw [one_div_lt_one_div (by norm_num) hsqrt_pos]
   exact hsqrt_lt
 
-/-- Headline Theorem 2(2)-(3) (Problem 9.4 & Lemma 5.3 adjoint drop) on `c(l2^2)`. -/
+/-- Headline Theorem 2(2)-(3) (Problem 9.4 & adjoint quotient-norm drop, answering the KLMM Prop. 5.1 / Lemma 5.2 question) on `c(l2^2)`. -/
 theorem klmm_problem_9_4_negative :
     secondNumericalIndex C(OnePoint ℕ, EuclideanSpace ℝ (Fin 2)) = 1 / 2 ∧
       1 / Real.sqrt 2 ≤

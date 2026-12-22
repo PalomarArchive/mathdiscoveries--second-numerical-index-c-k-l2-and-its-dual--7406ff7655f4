@@ -30,15 +30,15 @@
       "path": "formalization.yaml",
       "source_sha256": "75d53d9222e101b1a3844112bd34c32eb5dfe44c291d18f0b465ed307abedebe",
       "source_lines": 332,
-      "reader_sha256": "d893df14d12232fad7f89a3a2e1d5b6408120c2eb93d69a38dfe29815961ef24",
-      "reader_lines": 309,
+      "reader_sha256": "b5d8e443c3635ac7a6578bb546bea01025b5038a7a94838d9e87cd9556ae7cb8",
+      "reader_lines": 311,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "CITATION.cff",
       "source_sha256": "0d01cd06da0c988e36596169166f2b3c1cf449bc47c9d13292e205bbdf063502",
       "source_lines": 31,
-      "reader_sha256": "2bbd30aa0dc8310c50c252fbbf4a92a96e1621806be43e25850f79329d26ee33",
+      "reader_sha256": "e2dfbe829eb8b2133687d2e1935fc9f6649d28de498e7a9b00de90127eaaac97",
       "reader_lines": 32
     }
   ]
