@@ -113,7 +113,7 @@ sources:
     id: "https://zbmath.org/?q=an:0202.41701"
     type: paper
     location: "J. London Math. Soc. (2) 2 (1970), 481-488"
-    relationship: background
+    relationship: independently-proves
     note: >-
       Read depth: cited via KLMM 2017 Prop. 1.5; primary full text not read.
       Adjoint numerical-radius invariance v(T*) = v(T) is proved
