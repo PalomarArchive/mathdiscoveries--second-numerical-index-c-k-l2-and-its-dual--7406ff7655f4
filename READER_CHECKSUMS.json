@@ -14,21 +14,17 @@
       "path": "SecondNumericalIndexCKL2AndItsDual/fidelity.json",
       "source_sha256": "da994a58a1f062e1815e0b032f7509f5f43bf5ba566657d5efa925d82e345c7d",
       "source_lines": 356,
-      "reader_sha256": "7822e34ad188932b87bf9a46320ca09077a4eaec84d2471f537ee1395dd8f3d3",
+      "reader_sha256": "6f24f4be4b31120b7c8cff7ebd9f663137ecfba4b0e044769cf4f48bd020da77",
       "reader_lines": 284,
-      "summary": "standalone reader metadata export",
-      "sha256": "6f24f4be4b31120b7c8cff7ebd9f663137ecfba4b0e044769cf4f48bd020da77",
-      "bytes": 17119
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "SecondNumericalIndexCKL2AndItsDual/receipt.json",
       "source_sha256": "113e9379031ed14d38171bca659b9c058630370987dd0bd68f67d1fd3e72f1e1",
       "source_lines": 2149,
-      "reader_sha256": "9dba573442f33e1357ebdedc8b042fd44ae909b6274fe20f6aabaf9b0a633d53",
+      "reader_sha256": "f5c0ebe9c14084456aa2e3f90e6a89dcb9adc4476e37fd142dfef0506778c584",
       "reader_lines": 1948,
-      "summary": "standalone reader metadata export",
-      "sha256": "f5c0ebe9c14084456aa2e3f90e6a89dcb9adc4476e37fd142dfef0506778c584",
-      "bytes": 130580
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
@@ -171,8 +167,8 @@
       "path": "SecondNumericalIndexCKL2AndItsDual.lean",
       "source_sha256": "85aed3dd4c102e6ee6180a169f4f47b1f8c3d9ffb356f443cebecb195ee35961",
       "source_lines": 32,
-      "reader_sha256": "26a37dde8400973df237d777f6b4d00cd217d7acaab69cac30632128be5cbbfb",
-      "reader_lines": 32,
+      "reader_sha256": "aa62bc6712a5ea9fea213d5bb87703f4493f604c7e5cd68fa4d1af53beb787ce",
+      "reader_lines": 33,
       "dossier_sha256": "85aed3dd4c102e6ee6180a169f4f47b1f8c3d9ffb356f443cebecb195ee35961",
       "summary": "comment-only docstring clarification (Prop. 5.1 / Lemma 5.2 attribution)",
       "dossier_code_sha256": "3dc244bf9e9710963d9e2c3e8f62105c859585bf7df3672b2a60d728c3b55929",
@@ -182,9 +178,7 @@
           false,
           "mod_doc"
         ]
-      ],
-      "sha256": "aa62bc6712a5ea9fea213d5bb87703f4493f604c7e5cd68fa4d1af53beb787ce",
-      "bytes": 1991
+      ]
     },
     {
       "path": "SecondNumericalIndexCKL2AndItsDual/DualAndProblem94.lean",
@@ -285,9 +279,85 @@
     },
     {
       "path": "SecondNumericalIndexCKL2AndItsDual/ContinuousMapSharp.lean",
-      "sha256": "ccbd5dfc078e7ca2aa66cd778e531e4dd90233c96b038209e0b13357558e8eb7",
-      "bytes": 37918,
-      "dossier_sha256": "db6f9f850a418cc21b68f21e5713649603179fdbcc0de59088eb987b2f06777a"
+      "dossier_sha256": "db6f9f850a418cc21b68f21e5713649603179fdbcc0de59088eb987b2f06777a",
+      "reader_sha256": "ccbd5dfc078e7ca2aa66cd778e531e4dd90233c96b038209e0b13357558e8eb7",
+      "reader_lines": 738,
+      "source_sha256": "db6f9f850a418cc21b68f21e5713649603179fdbcc0de59088eb987b2f06777a",
+      "source_lines": 738,
+      "summary": "comment-only docstring clarification (C(K, C)_R realification)",
+      "dossier_code_sha256": "a85bdcb23112cc3a087c2c59b33a2104517ceaa24c28d1bbc57e2bc222f4258d",
+      "dossier_doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          369,
+          false,
+          "decl_doc"
+        ],
+        [
+          581,
+          false,
+          "decl_doc"
+        ],
+        [
+          605,
+          false,
+          "decl_doc"
+        ],
+        [
+          613,
+          false,
+          "decl_doc"
+        ],
+        [
+          632,
+          false,
+          "decl_doc"
+        ]
+      ]
     }
   ]
 }
