@@ -10,8 +10,8 @@ project:
     library, zero native_decide, standard axioms only):
     n'(C(K, H)) >= 1/2 for every nonempty compact Hausdorff K with a
     contractive linear projection onto Z(C(K, H)) and continuous skew-adjoint
-    multiplier characterization; sharp equality n'(C(K, l2^d)) = n'(C(K, C)) =
-    1/2 whenever K has a non-isolated G_delta point (including infinite compact
+    multiplier characterization; sharp equality n'(C(K, l2^d)) = n'(C(K, C)_R) =
+    1/2 (with C(K, C)_R regarded as a real Banach space) whenever K has a non-isolated G_delta point (including infinite compact
     metric and countably infinite compact Hausdorff spaces, partially answering
     KLMM Problem 9.6); n'(l1(Gamma, H)) >= 1/sqrt(2) for nonempty Gamma;
     isometric dual C(K, H)* ~= l1(K, H) and strict dual separation n'(X*) >
@@ -254,7 +254,7 @@ alignment:
       module: "Challenge"
       status: proved
       note: "Contractive linear projection P with ||P T|| <= ||T|| for all T (equivalently ||P|| <= 1), v(P T) = 0, ||T - P T|| <= 2 v(T), and characterization of Z(C(K, l2^d)) as continuous skew-adjoint multipliers."
-    - source: "Claim 3: sharp equality n'(C(K, l2^d)) = n'(C(K, C)) = 1/2 at a non-isolated G_delta point"
+    - source: "Claim 3: sharp equality n'(C(K, l2^d)) = n'(C(K, C)_R) = 1/2 (realification) at a non-isolated G_delta point"
       lean: "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_eq_half"
       module: "Challenge"
       status: proved
@@ -298,7 +298,7 @@ alignment:
       lean: "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_c0_contrast"
       module: "Challenge"
       status: proved
-      note: "Explicit isomorphism c(H) ~= c0(H), isometric duals c0(H)* ~= l1(N, H) ~= c(H)*, and n'(c0(H)) >= n'(c0(H)*) >= 1/sqrt(2) > 1/2 = n'(c(H))."
+      note: "Existence of a bounded linear isomorphism c(H) ~= c0(H) (witnessed in Solution / C0Contrast.lean by an explicit coordinate map), isometric duals c0(H)* ~= l1(N, H) ~= c(H)*, and n'(c0(H)) >= n'(c0(H)*) >= 1/sqrt(2) > 1/2 = n'(c(H))."
     - source: "Claim 12: Phillips-Whitley noncomplementation of c0, c(l2^d), and c0(l2^d) in their l_infty biduals"
       lean: "SecondNumericalIndexCKL2AndItsDual.no_bounded_projection_ellInf_to_c0_and_c"
       module: "Challenge"

@@ -17,7 +17,7 @@ abstract: >-
   corollaries, and two supporting results, for the second numerical index n'(X)
   of real Banach spaces C(K, l2^d) (d >= 2), l1(Gamma, l2^d), c(l2^d), and
   c0(l2^d): universal lower bound n'(C(K, l2^d)) >= 1/2 with contractive skew
-  projection; sharp equality n'(C(K, l2^d)) = n'(C(K, C)) = 1/2 at any
+  projection; sharp equality n'(C(K, l2^d)) = n'(C(K, C)_R) = 1/2 (regarded as a real Banach space) at any
   non-isolated G_delta point (including infinite compact metrizable and
   countably infinite compact Hausdorff K); universal lower bound
   n'(l1(Gamma, l2^d)) >= 1/sqrt(2) for every nonempty Gamma; isometric dual

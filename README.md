@@ -8,7 +8,7 @@ Generated and checked by AI systems. No human mathematician has yet refereed the
 
 1. `secondNumericalIndex_continuousMap_ge_half`: $n'(C(K, \ell_2^d)) \ge 1/2$ for nonempty compact Hausdorff $K$ and $d \ge 2$.
 2. `continuousMap_skew_projection`: contractive linear projection onto $Z(C(K, \ell_2^d))$ with $\|T - PT\| \le 2\,v(T)$ and continuous skew-multiplier characterization.
-3. `secondNumericalIndex_continuousMap_eq_half`: $n'(C(K, \ell_2^d)) = n'(C(K, \mathbb{C})) = 1/2$ whenever $K$ has a non-isolated $G_\delta$ point.
+3. `secondNumericalIndex_continuousMap_eq_half`: $n'(C(K, \ell_2^d)) = n'(C(K, \mathbb{C})_{\mathbb{R}}) = 1/2$ (with $C(K, \mathbb{C})_{\mathbb{R}}$ regarded as a real Banach space) whenever $K$ has a non-isolated $G_\delta$ point.
 4. `secondNumericalIndex_continuousMap_metrizable_eq_half`: equality $1/2$ for every infinite compact metric space $K$.
 5. `secondNumericalIndex_continuousMap_countable_eq_half`: equality $1/2$ for every countably infinite compact Hausdorff space $K$.
 6. `secondNumericalIndex_ell1_ge_inv_sqrt_two`: $n'(\ell_1(\Gamma, \ell_2^d)) \ge 1/\sqrt{2}$ for every nonempty $\Gamma$ and $d \ge 2$.

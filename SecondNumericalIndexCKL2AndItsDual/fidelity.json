@@ -10,7 +10,7 @@
     "specification_definitions": 9,
     "compared_theorems": 12,
     "supporting": 86,
-    "note": "axiom_reports counts the 98 standalone #print axioms theorem queries in SecondNumericalIndexCKL2AndItsDual/Verify.lean (12 compared theorems + 86 supporting public theorems); the 9 specification definitions, helper definitions, and compiler-generated auxiliary declarations such as *.eq_1 lack standalone #print axioms queries, and the 29 Sanity.lean declarations (11 hypothesis-satisfiability witnesses + 18 calibration tests) are checked separately by the kernel sanity audit."
+    "note": "axiom_reports counts the 98 standalone #print axioms theorem queries in SecondNumericalIndexCKL2AndItsDual/Verify.lean (12 compared theorems + 86 supporting public theorems); the 9 specification definitions, helper definitions, and compiler-generated auxiliary declarations such as *.eq_1 lack standalone #print axioms queries, and the 29 Sanity.lean declarations (11 hypothesis-satisfiability witnesses + 18 calibration tests) are checked separately by the kernel sanity audit. In the binary main/supporting schema below, role='main' (is_main=true, 10 entries) deliberately groups the 8 main theorems together with the 2 direct corollaries (C4 and C5), while role='supporting' (2 entries: C8 and C12) marks the 2 supporting results, matching the published breakdown (8 main theorems, 2 direct corollaries, 2 supporting results)."
   },
   "external_hypotheses": [],
   "claims": [
@@ -45,7 +45,7 @@
       "id": "C3",
       "is_main": true,
       "role": "main",
-      "informal_statement": "For every compact Hausdorff space K containing a non-isolated G_δ point t₀ ∈ K and every integer d ≥ 2, the second numerical indices satisfy n'(C(K, ℓ₂ᵈ)) = 1/2 and n'(C(K, ℂ)) = 1/2.",
+      "informal_statement": "For every compact Hausdorff space K containing a non-isolated G_δ point t₀ ∈ K and every integer d ≥ 2, the second numerical indices satisfy n'(C(K, ℓ₂ᵈ)) = 1/2 and n'(C(K, ℂ)_ℝ) = 1/2 (regarding C(K, ℂ) as a real Banach space).",
       "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_eq_half",
       "lean_statement_sha256": "86481f389a024935911d254735c1cadc16e9aa8faabf6d31053e7dcf5f6197db",
       "witness_coverage": "required",
@@ -58,7 +58,7 @@
       "id": "C4",
       "is_main": true,
       "role": "main",
-      "informal_statement": "For every infinite compact metric space K and every integer d ≥ 2, the second numerical indices satisfy n'(C(K, ℓ₂ᵈ)) = 1/2 and n'(C(K, ℂ)) = 1/2.",
+      "informal_statement": "For every infinite compact metric space K and every integer d ≥ 2, the second numerical indices satisfy n'(C(K, ℓ₂ᵈ)) = 1/2 and n'(C(K, ℂ)_ℝ) = 1/2 (regarding C(K, ℂ) as a real Banach space).",
       "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_metrizable_eq_half",
       "lean_statement_sha256": "3cb250224d9ac48f29067bf288527c9c9982f84e389f2524fa61f8d855432aa1",
       "witness_coverage": "required",
@@ -71,7 +71,7 @@
       "id": "C5",
       "is_main": true,
       "role": "main",
-      "informal_statement": "For every countably infinite compact Hausdorff space K and every integer d ≥ 2, the second numerical indices satisfy n'(C(K, ℓ₂ᵈ)) = 1/2 and n'(C(K, ℂ)) = 1/2.",
+      "informal_statement": "For every countably infinite compact Hausdorff space K and every integer d ≥ 2, the second numerical indices satisfy n'(C(K, ℓ₂ᵈ)) = 1/2 and n'(C(K, ℂ)_ℝ) = 1/2 (regarding C(K, ℂ) as a real Banach space).",
       "lean_theorem": "SecondNumericalIndexCKL2AndItsDual.secondNumericalIndex_continuousMap_countable_eq_half",
       "lean_statement_sha256": "bf48ef20a921bcb37b49cbd03ec9c56b3ac1b3c01089b032e0b10c4dc97ed064",
       "witness_coverage": "required",
